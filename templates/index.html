@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Windchill Assistant</title>
+    <link rel="stylesheet" href="/static/css/style.css?v={{ asset_v('css/style.css') }}" />
+    <style>
+        /* Tab nav — inline to guarantee render regardless of CSS cache */
+        .tab-nav {
+            display: flex !important;
+            align-items: center;
+            flex-shrink: 0;
+            height: 46px;
+            background: #ffffff;
+            border-bottom: 2px solid #dde2eb;
+            padding: 0 16px;
+            gap: 4px;
+        }
+        .tab-btn {
+            background: transparent;
+            border: none;
+            border-bottom: 3px solid transparent;
+            color: #6d89a8;
+            font-size: 13px;
+            font-weight: 600;
+            padding: 0 18px;
+            height: 100%;
+            cursor: pointer;
+            transition: color .15s, border-color .15s;
+        }
+        .tab-btn:hover  { color: #0066cc; }
+        .tab-btn.active { color: #0066cc; border-bottom-color: #0066cc; }
+        .wc-conn-pill   { margin-left: auto; display: flex; align-items: center;
+                          gap: 6px; font-size: 11px; color: #6d89a8; }
+        .tab-content    { display: flex !important; flex: 1; overflow: hidden; flex-direction: column; }
+        .tab-pane       { display: none; flex: 1; overflow: hidden; }
+        .tab-pane.active{ display: flex !important; flex-direction: column; }
+        #pane-chat      { flex-direction: row !important; }
+        #pane-chat .body-layout { display: flex; flex: 1; overflow: hidden; }
+    </style>
+</head>
+<body>
+
+<div class="app-container">
+
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+        <div class="header-brand">
+            <div class="brand-icon">W</div>
+            <div class="brand-text">
+                <span class="brand-name">Windchill Assistant</span>
+                <span class="brand-sub">QR Recall Support</span>
+            </div>
+        </div>
+        <div class="header-meta">
+            <span class="status-pill" id="statusPill">
+                <span class="status-dot" id="statusDot"></span>
+                <span id="statusLabel">Connecting…</span>
+            </span>
+            <span class="qa-badge" id="qaBadge">0 Q&amp;As</span>
+        </div>
+    </header>
+
+    <!-- ===== TAB NAV ===== -->
+    <nav class="tab-nav">
+        <button class="tab-btn active" data-tab="chat"  onclick="switchTab('chat')">
+            💬 Chat
+        </button>
+        <button class="tab-btn" data-tab="parts" onclick="switchTab('parts')">
+            🔍 Part Search
+        </button>
+        <button class="tab-btn" data-tab="docs"  onclick="switchTab('docs')">
+            📄 Documents
+        </button>
+        <button class="tab-btn" data-tab="clogs" onclick="switchTab('clogs')">
+            🏷️ CLOGS Codes
+        </button>
+    </nav>
+
+    <!-- ===== TAB CONTENT ===== -->
+    <div class="tab-content">
+
+        <!-- ── TAB 1: Chat ── -->
+        <div class="tab-pane active" id="pane-chat">
+            <div class="body-layout">
+
+                <!-- LEFT: Questions panel -->
+                <aside class="questions-panel">
+                    <div class="qp-header">
+                        <div class="qp-title-row">
+                            <span class="qp-title">Questions</span>
+                            <span class="qp-count" id="qpCount">0</span>
+                        </div>
+                        <div class="qp-search-wrap">
+                            <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                                <circle cx="8.5" cy="8.5" r="5.5" stroke="currentColor" stroke-width="1.6"/>
+                                <path d="M15 15l-3.2-3.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                            </svg>
+                            <input type="text" id="qpSearch" class="qp-search"
+                                   placeholder="Search questions…" autocomplete="off"
+                                   oninput="filterQuestions(this.value)" />
+                        </div>
+                    </div>
+                    <ul class="question-list" id="questionList"></ul>
+                </aside>
+
+                <!-- RIGHT: Chat panel -->
+                <main class="chat-panel">
+                    <div class="chat-messages" id="chatMessages"></div>
+                    <div class="chat-footer">
+                        <div class="chat-input-row">
+                            <input type="text" id="chatInput" class="chat-input"
+                                   placeholder="Type your question, or click one on the left…"
+                                   autocomplete="off" onkeydown="handleInputKeydown(event)" />
+                            <button class="send-btn" id="sendBtn" onclick="handleSend()">
+                                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <path d="M22 2L11 13" stroke="currentColor" stroke-width="2"
+                                          stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor"
+                                          stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                Send
+                            </button>
+                        </div>
+                        <div class="chat-hint">
+                            Press <kbd>Enter</kbd> to send
+                            <span class="hint-sep">•</span>
+                            AI fallback via Ollama llama3.2
+                        </div>
+                    </div>
+                </main>
+
+            </div><!-- /body-layout -->
+        </div><!-- /pane-chat -->
+
+        <!-- ── TAB 2: Part Search ── -->
+        <div class="tab-pane" id="pane-parts">
+            <div class="wc-layout">
+
+                <!-- Sidebar: search form -->
+                <aside class="wc-sidebar">
+                    <h2 class="wc-title">Part Search</h2>
+                    <p class="wc-subtitle">Search parts directly in Windchill</p>
+
+                    <!-- View filter -->
+                    <div class="part-view-toggle">
+                        <button class="part-view-btn active" id="viewDesign"         onclick="setPartView('Design')">Design</button>
+                        <button class="part-view-btn"        id="viewManufacturing"  onclick="setPartView('Manufacturing')">Manufacturing</button>
+                        <button class="part-view-btn"        id="viewNL92"           onclick="setPartView('NL92')">NL92</button>
+                    </div>
+
+                    <div class="wc-form">
+                        <input type="text" id="partInput" class="wc-input"
+                               placeholder="Enter part number…"
+                               autocomplete="off"
+                               onkeydown="if(event.key==='Enter') searchPart()" />
+                        <button class="wc-btn" id="partSearchBtn" onclick="searchPart()">
+                            Search
+                        </button>
+                    </div>
+                    <div id="partHistory" class="wc-history"></div>
+                </aside>
+
+                <!-- Main: results -->
+                <div class="wc-main" id="partResultsArea">
+                    <div class="wc-placeholder">
+                        <div class="wc-placeholder-icon">🔍</div>
+                        <p>Enter a part number on the left to search Windchill</p>
+                    </div>
+                </div>
+
+            </div>
+        </div><!-- /pane-parts -->
+
+        <!-- ── TAB 3: Documents ── -->
+        <div class="tab-pane" id="pane-docs">
+            <div class="wc-layout">
+
+                <!-- Sidebar: search form -->
+                <aside class="wc-sidebar">
+                    <h2 class="wc-title">Document Search</h2>
+                    <p class="wc-subtitle">Single or bulk status check from Windchill</p>
+
+                    <!-- Mode toggle -->
+                    <div class="doc-mode-toggle">
+                        <button class="doc-mode-btn active" id="modeSingle" onclick="setDocMode('single')">Single</button>
+                        <button class="doc-mode-btn"        id="modeBulk"   onclick="setDocMode('bulk')">Bulk Check</button>
+                    </div>
+
+                    <!-- Single mode -->
+                    <div id="docModeSingle" class="wc-form">
+                        <input type="text" id="docInput" class="wc-input"
+                               placeholder="Enter document number…"
+                               autocomplete="off"
+                               onkeydown="if(event.key==='Enter') searchDocument()" />
+                        <button class="wc-btn" id="docSearchBtn" onclick="searchDocument()">
+                            🔍 Search Document
+                        </button>
+                    </div>
+
+                    <!-- Bulk mode -->
+                    <div id="docModeBulk" class="wc-form" style="display:none">
+                        <textarea id="docBulkInput" class="wc-input doc-bulk-input"
+                                  placeholder="Enter one document number per line…&#10;D002002701&#10;D002387757&#10;D002389507"
+                                  rows="6"></textarea>
+                        <button class="wc-btn" id="docBulkBtn" onclick="checkBulkStatus()">
+                            📋 Check All Status
+                        </button>
+                    </div>
+
+                    <div id="docHistory" class="wc-history"></div>
+                </aside>
+
+                <!-- Main: results -->
+                <div class="wc-main" id="docResultsArea">
+                    <div class="wc-placeholder">
+                        <div class="wc-placeholder-icon">📄</div>
+                        <p>Enter a document number on the left, or use <strong>Bulk Check</strong> to check multiple documents at once.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div><!-- /pane-docs -->
+
+        <!-- ── TAB 4: CLOGS Codes ── -->
+        <div class="tab-pane" id="pane-clogs">
+            <div class="wc-layout">
+
+                <!-- Sidebar: search form -->
+                <aside class="wc-sidebar">
+                    <h2 class="wc-title">CLOGS Code Search</h2>
+                    <p class="wc-subtitle">Find CLOGS codes by description, code, or classification</p>
+
+                    <div class="wc-form">
+                        <input type="text" id="clogsInput" class="wc-input"
+                               placeholder="e.g. amplifier, 3BT000, battery…"
+                               autocomplete="off"
+                               oninput="onClogsInput()"
+                               onkeydown="if(event.key==='Enter') searchClogs()" />
+                        <button class="wc-btn" id="clogsSearchBtn" onclick="searchClogs()">
+                            🔍 Search
+                        </button>
+                    </div>
+                    <div id="clogsHistory" class="wc-history"></div>
+                </aside>
+
+                <!-- Main: results -->
+                <div class="wc-main" id="clogsResultsArea">
+                    <div class="wc-placeholder">
+                        <div class="wc-placeholder-icon">🏷️</div>
+                        <p>Enter a description, CLOGS code, or classification keyword to find matching codes.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div><!-- /pane-clogs -->
+
+    </div><!-- /tab-content -->
+</div><!-- /app-container -->
+
+<script src="/static/js/chat.js?v={{ asset_v('js/chat.js') }}"></script>
+</body>
+</html>

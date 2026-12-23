@@ -1,0 +1,165 @@
+[
+  {
+    "id": 1,
+    "question": "How to Create a Control Document Id Creation:",
+    "answer": "Open the CR or Windchill Location where the Document needs to be created\nClick on the New Document Icon\nThis window appears --> Click on the Drop Down-->Select the type of Document\nOnce you click on the Document type the below Window appears -->\na). Primary Content Source:- Click on Browse Button and select the file from your Local Folder --> Click Open --> A File name will be visible in the Grey Area beside the Browse button\nb). General: - Type the Name of Document --> Description of the Document\nc). Document Attributes: -  Select the language of the Document from the Drop Down --> Publish MS office Native Content\nd). Document Classification: -\nDMR – Select Yes/No\nDesign Category – Select the Design Category from the Drop Down\nControlled By – Regulatory\nRisk Management – Default\nUsability Engineering File – Default\nDMR Group Number: Select the DMR Group Number\ne). Service Attributes:-\nCSIP Level – Default\nInformation Type – Default\nf). System – Default\nClick Next on the bottom -->Window for Security Labels Appears\nSelect SGI from Drop Down as “ 3 Controlled, listed in US EAR US-origin/subject to the US EAR\nSelect ECCN from Drop down as “EAR99”\nClick Next --> Window for Attachments will appear\nClick on the attach new file and Click open --> Select the Category of the attached File --> Click OK\nDocument is created - D00xxxxx\nThe similar window as below will appear on your Screen\nOnce your Document is created you need to release this Document vis a QR (Quick Release CN) lets see the Steps of creating it below",
+    "images": [
+      "SOP_for_PDM_workflow_rId6.png",
+      "SOP_for_PDM_workflow_rId7.png",
+      "SOP_for_PDM_workflow_rId8.png",
+      "SOP_for_PDM_workflow_rId9.png",
+      "SOP_for_PDM_workflow_rId10.png",
+      "SOP_for_PDM_workflow_rId11.png",
+      "SOP_for_PDM_workflow_rId12.png",
+      "SOP_for_PDM_workflow_rId13.png",
+      "SOP_for_PDM_workflow_rId14.png",
+      "SOP_for_PDM_workflow_rId15.png",
+      "SOP_for_PDM_workflow_rId16.png",
+      "SOP_for_PDM_workflow_rId17.png",
+      "SOP_for_PDM_workflow_rId18.png",
+      "SOP_for_PDM_workflow_rId19.png",
+      "SOP_for_PDM_workflow_rId20.png",
+      "SOP_for_PDM_workflow_rId21.png"
+    ],
+    "source_doc": "SOP for PDM workflow"
+  },
+  {
+    "id": 2,
+    "question": "How to Create a Quick Release \tQR:",
+    "answer": "Open the Location / CR\nClick on Actions --> New -->New Change Notice\nThe below page appears – New Change Notice\n3.1 Select Type from Drop Down--> Quick Release CN\n3.2 Attributes – Name the QR as QR_Name of the DOC/Activity for Release, “Category”, “Description”, “Solution”, “Location”, “Complete Change Notice task neded”– to kept Blank /Default\n3.3 Project Attributes -\nPhilips Project Id – You can get the Project Id from CR , or Choose from the below\nClick Ok\nECT\n4.1.1 Rename the ECT as Similar to your QR just Keeping ECT as prefix\nfor ex- ECT_Demo Doc Id Relase\n4.1.2 Select the Need by Date from the Calendar pop up\n4.2 Seting up Assignee & Approvers\nSearch in the search bar provided in the participant list\n4.2.1 Assignee – The person who creates this QR/ECT is the Assignee , i.e search you name here\nTick the box in front of the actual result which appeared after search and clear the search bar and proceed for Approvers names in similar way as shown below\n4.2.2 Approver –The Cross Functional Teams who are going to approve your Created DOC\nList of mandatory Approvers , (who are Accountable and Users)\nType the names and tick mark in either of 2 boxes dependent on the Approver type as below\n4.3 Click Next --> The Below Window will appear\n4.3 Click on the Add Resulting objects button\n4.4 The Below Window will appear\nType the DOC ID in Number Section\nSelect the DOC id and click OK --> The window will be closed and you will get back to previous window and see the DOC is in resulting objects as below--> Click Finish\nClick on Submit Now --> QR is Created and Routed for approval, You can view the QR Created as below –this can be accessed from Recent activities on home page",
+    "images": [
+      "SOP_for_PDM_workflow_rId22.png",
+      "SOP_for_PDM_workflow_rId23.png",
+      "SOP_for_PDM_workflow_rId24.png",
+      "SOP_for_PDM_workflow_rId25.png",
+      "SOP_for_PDM_workflow_rId26.png",
+      "SOP_for_PDM_workflow_rId27.png",
+      "SOP_for_PDM_workflow_rId28.png",
+      "SOP_for_PDM_workflow_rId34.png",
+      "SOP_for_PDM_workflow_rId35.png",
+      "SOP_for_PDM_workflow_rId36.png",
+      "SOP_for_PDM_workflow_rId37.png",
+      "SOP_for_PDM_workflow_rId38.png",
+      "SOP_for_PDM_workflow_rId39.png",
+      "SOP_for_PDM_workflow_rId40.png",
+      "SOP_for_PDM_workflow_rId41.png",
+      "SOP_for_PDM_workflow_rId42.png"
+    ],
+    "source_doc": "SOP for PDM workflow"
+  },
+  {
+    "id": 3,
+    "question": "How to add approver’s in QR (Quick release):",
+    "answer": "Case 1 : When the QR is already routed in windchill and it’s under Implementation stage,\nIn such case Author don’t have rights to add or remove approver from QR , you need to reach out to PDM configuration team they can help.\nCase 2 : When the QR is still in work stage and author needs to add approver:\nOpen Windchill Open QR Go to Action Edit  Under Edit Change Task  Participant List  You can check and uncheck the required approver (Accounable) / Approver (User)",
+    "images": [
+      "SOP_for_PDM_workflow_rId47.png",
+      "SOP_for_PDM_workflow_rId48.png"
+    ],
+    "source_doc": "SOP for PDM workflow"
+  },
+  {
+    "id": 4,
+    "question": "How to add Updated Document in existing QR:",
+    "answer": "Case 1 : When the QR is routed in windchill for approval and it’s still under review stage and not yet released and if author need to update the content in windchill in such case author need to recall the QR\nOpen windchill Open QR  Go to Action  Recall Workflow\nThen Go to Process Tab of QR or you may also received an recall workflow task mail\nClick on recall workflow task  Add comment Complete task.\nNow open Document id ActionReplace contentBrowse the updated file\nThen Open QRGo To process Tab Click on Complete Change Notice Task\nThe QR will get routed for approval again.",
+    "images": [
+      "SOP_for_PDM_workflow_rId49.png",
+      "SOP_for_PDM_workflow_rId50.png",
+      "SOP_for_PDM_workflow_rId51.png",
+      "SOP_for_PDM_workflow_rId52.png",
+      "SOP_for_PDM_workflow_rId53.png"
+    ],
+    "source_doc": "SOP for PDM workflow"
+  },
+  {
+    "id": 5,
+    "question": "How to add/Replace Content or attachment in Document id:",
+    "answer": "If the Document id is still in In-work stage and author need to add or replace Document\nOpen Document id ActionReplace contentBrowse the updated file",
+    "images": [
+      "SOP_for_PDM_workflow_rId52.png",
+      "SOP_for_PDM_workflow_rId54.png"
+    ],
+    "source_doc": "SOP for PDM workflow"
+  },
+  {
+    "id": 6,
+    "question": "If Author need to add Extra Attachment under Document:",
+    "answer": "Open Document id Content  Attachment Click on pencil Symbol\nClick on Attached new file optionAdd categorycheck in",
+    "images": [
+      "SOP_for_PDM_workflow_rId55.png",
+      "SOP_for_PDM_workflow_rId56.png"
+    ],
+    "source_doc": "SOP for PDM workflow"
+  },
+  {
+    "id": 7,
+    "question": "If Author need to Edit /Remove Extra Attachment under Document:",
+    "answer": "Open Document id Content  Attachment Click on pencil Symbol\nSelect the attachment using the check box click on Manus – symbol\nClick on Attached new file optionAdd categorycheck in for adding updated file",
+    "images": [
+      "SOP_for_PDM_workflow_rId55.png",
+      "SOP_for_PDM_workflow_rId57.png",
+      "SOP_for_PDM_workflow_rId56.png"
+    ],
+    "source_doc": "SOP for PDM workflow"
+  },
+  {
+    "id": 8,
+    "question": "Type of Change Notice (CN) creation",
+    "answer": "ECN (Engineering Change): Used for design or engineering-related changes.\nMCN (Manufacturing Change): Used for manufacturing or process-related changes.\nMDCN (Master Data Change Notice): The change involves only a maturity and attribute update, without traceability.",
+    "images": [],
+    "source_doc": "SOP for PDM workflow"
+  },
+  {
+    "id": 9,
+    "question": "How to create ECN-ECT (Engineering Change):",
+    "answer": "Step 1:\nOpen the CR/12NC number for new MCT creation → Select ‘New Change Notice’ from the action menu.\nStep 2:-\nCheck the correct template: Engineering Change Notice (ECN) → Name: ECN_Released of test part & related documents → Enter the Philips Project ID (type a digit or project name to display a selection list/CR Project ID) → Select CAIII Audit as per requirement → Click ‘Next.’\nNote:-\nEnsure the name is always mentioned as per the template (ECN_).\nFor project ID, Refer CR which is created by designer or PM.\nStep 3:\nClick on the highlighted pencil icon to open the ECT page.\nStep 4:\nCheck the correct template: Engineering Change Notice (ECN) → Name: ECT_Released of test part & related documents → Add approvers in the ‘Approvers (Content)’ section.\nStep 5:\nClick on the ‘+’ icon (ensure all attachments are added in the resulting objects) → Add the part number → Click Finish.\nNote –\nMake sure to add affected item(6NC/10NC/12NC/C-DOC)for release in Resulting objects, else it won’t be released in windchill.\nAlways add engineering part & AML under ECT.",
+    "images": [
+      "SOP_for_PDM_workflow_rId58.jpg",
+      "SOP_for_PDM_workflow_rId59.png",
+      "SOP_for_PDM_workflow_rId60.png",
+      "SOP_for_PDM_workflow_rId61.png",
+      "SOP_for_PDM_workflow_rId62.png",
+      "SOP_for_PDM_workflow_rId63.png",
+      "SOP_for_PDM_workflow_rId64.png"
+    ],
+    "source_doc": "SOP for PDM workflow"
+  },
+  {
+    "id": 10,
+    "question": "How to create MCN-MCT (Manufacturing Change):",
+    "answer": "Step 1:\nOpen the CR/12NC number for new MCT creation → Select ‘New Change Notice’ from the action menu (same process as ECN).\nCheck the correct template: Manufacturing Change Notice (MCN) → Name: MCN_released for top orderable Buy 12NC and FRU parts → Enter the Philips Project ID (type a digit or project name to display the selection list/CR Project ID) → Select CAIII Audit as per requirement → Click ‘Next.\nNote:-\nEnsure the name is always mentioned as per the template (MCN_).\nFor project ID, Refer CR which is created by designer or PM.\nGlobal manufacturing view (GMV) is mandatory for released for top orderable Buy 12NC and FRU parts\nDo not add distribution Target to GMV.\nIf the 12nc is present in SAP NL92 and there was no manufacturing view ever created, create it and release it in current release. Only for Buy Parts & buy in buy but FRU.\nDo not add DMRs & Structure in GMV. Exception-VIP docs, Incoming inspection documents(9500 and above).\nStep 2:\nClick on the highlighted pencil icon to open the MCT page.\nStep 3:\nCheck the correct template: Manufacturing Change Task (MCT) → Name: MCT_Released for top-level orderable Buy 12NC and FRU parts → Add approvers in the ‘Approvers (Content)’ section.\nStep 4:\nClick on the ‘+’ icon (ensure all attachments are added in the resulting objects) → Add the part number → Click Finish.\nNote –\nMake sure to add affected item(6NC/10NC/12NC/C-DOC)for release in Resulting objects, else it won’t be released in windchill.\nAlways add the Manufacturing part.",
+    "images": [
+      "SOP_for_PDM_workflow_rId65.png",
+      "SOP_for_PDM_workflow_rId66.png",
+      "SOP_for_PDM_workflow_rId67.png",
+      "SOP_for_PDM_workflow_rId68.png",
+      "SOP_for_PDM_workflow_rId69.png",
+      "SOP_for_PDM_workflow_rId70.png"
+    ],
+    "source_doc": "SOP for PDM workflow"
+  },
+  {
+    "id": 11,
+    "question": "How to create MDCN (Master Data Change Notice):",
+    "answer": "Step 1:\nOpen the CR/12NC number for new MDCN creation → Select ‘New Change Notice’ from the action menu (same process as ECN).\nCheck the correct template: Master Data Change Notice (MDCN) → Name: MDCN_Released for maturity change → Enter the Philips Project ID (type a digit or project name to display the selection list/CR Project ID) → Select CAIII Audit as per requirement → Click ‘Next.\nNote:-\nEnsure the name is always mentioned as per the template (MDCN_).\nFor project ID, Refer CR which is created by designer or PM.\nStep 2:\nClick on the highlighted pencil icon to open the MDCT page.\nStep 3:\nCheck the correct template: Master Data Change Task (MDCT) → Name: MDCT_Released for maturity change → Add approvers in the ‘Approvers (Content)’ section.\nStep 4:\nClick on the ‘+’ icon (ensure all attachments are added in the resulting objects) → Add the part number → Click Finish.\nNote :–\nAlways add engineering part & AML under MDCN\nCheck which parts require maturity changes, add them, and update the maturity attributes as needed.",
+    "images": [
+      "SOP_for_PDM_workflow_rId71.png",
+      "SOP_for_PDM_workflow_rId72.png",
+      "SOP_for_PDM_workflow_rId73.png",
+      "SOP_for_PDM_workflow_rId69.png",
+      "SOP_for_PDM_workflow_rId74.png"
+    ],
+    "source_doc": "SOP for PDM workflow"
+  },
+  {
+    "id": 12,
+    "question": "How to Download windchill BOM",
+    "answer": "Search for the required part in Windchill\nNavigate to Uses View under the Structure tab\nReview the part hierarchy for accuracy\nSelect the Export option\nChoose XLSX format for download\nVerify the BOM contents before sharing or using",
+    "images": [
+      "SOP_for_PDM_workflow_rId75.png",
+      "SOP_for_PDM_workflow_rId76.png",
+      "SOP_for_PDM_workflow_rId77.png",
+      "SOP_for_PDM_workflow_rId78.png"
+    ],
+    "source_doc": "SOP for PDM workflow"
+  }
+]

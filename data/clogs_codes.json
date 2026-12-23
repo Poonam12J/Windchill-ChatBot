@@ -1,0 +1,7136 @@
+[
+  {
+    "section": "4.3",
+    "leaf_node": "Artwork Master",
+    "code": "2WZ000",
+    "description": "Remaining printed matter"
+  },
+  {
+    "section": "4.4.1",
+    "leaf_node": "Loudspeaker Box",
+    "code": "4AE600",
+    "description": "Loudspeaker boxes"
+  },
+  {
+    "section": "4.4.2",
+    "leaf_node": "Low Noise Amplifier / Splitter / Modulator",
+    "code": "3BT000",
+    "description": "Amplifier modules"
+  },
+  {
+    "section": "4.4.2",
+    "leaf_node": "Low Noise Amplifier / Splitter / Modulator",
+    "code": "3TQ000",
+    "description": "Signal splitters for tuners"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3CR100",
+    "description": "Sensor elements; incl. SMD"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3CR300",
+    "description": "Sensor modules"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3CT000",
+    "description": "Photo voltaic elements"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3CY000",
+    "description": "Remaining opto-electronic devices"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3UD500",
+    "description": "EM Assembly/Module for Consumer Product, not defined elsewhere"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3UH000",
+    "description": "Camera-, optical disk- and other AV module for Consumer Product"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3VE200",
+    "description": "Cooling units"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3VE610",
+    "description": "Dedicated data communication"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3VE620",
+    "description": "Dedicated image processing"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3VE630",
+    "description": "Image handling"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3VE720",
+    "description": "Detectors"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3VE730",
+    "description": "Image intensifier"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3VE760",
+    "description": "Video cameras"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3VE800",
+    "description": "optics"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3VE900",
+    "description": "Other complex components for PMS"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3VE910",
+    "description": "Other complex PMS X-Ray components"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3VF300",
+    "description": "Medical User interface assemblies"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3VF350",
+    "description": "Medical interactive UI assy. cont. display panel, touch syst., GU"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3VF360",
+    "description": "Med. Simple UI assy. cont. E/M components, character display"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3VF400",
+    "description": "X-Ray tubes"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3VF600",
+    "description": "Medical User interface Components"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3VF610",
+    "description": "Medical UI: On-off switches"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3VF630",
+    "description": "Medical UI: track board, joystick"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3VF690",
+    "description": "Other Medical User Interface Components"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3WM100",
+    "description": "Zigbee WPAN Module (IEEE 802.15.4)"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3WM200",
+    "description": "Bluetooth WPAN Module (IEEE 802.15.1)"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3WM300",
+    "description": "Wi-Fi WLAN Modules (IEEE802.11x)"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3WM400",
+    "description": "WiMedia UWB WPAN Module (IEEE 802.15.3x)"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3WM500",
+    "description": "WiMAX WMAN Module (IEEE 802.16)"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3WM900",
+    "description": "Remaining Wireless Network Modules"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3ZA000",
+    "description": "Heating elements and heating electrodes"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3ZM000",
+    "description": "Microwave solid state components"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "3ZM100",
+    "description": "Ferrite components (circulators/isolators)"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "4GA000",
+    "description": "Men shavers"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "4GA800",
+    "description": "Men Shaver Accessories"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "4GB000",
+    "description": "Lady shavers"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "4GB200",
+    "description": "Hair trimmers"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "4GB300",
+    "description": "Depilation appliances"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "4GC000",
+    "description": "Personal care appliances; incl toothbrush, dental floss"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "4GD000",
+    "description": "Hair care appliances; incl styler, curler"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "4GE000",
+    "description": "Kitchen appliances: juicer, mixer, blender, food processor, grinder"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "4GF000",
+    "description": "Kitchen appliances: coffee maker, toaster, grill, (air)frier"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "4GG000",
+    "description": "Kitchen appliances: rice cooker, water kettle"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "4GJ000",
+    "description": "Domestic cleaning appliances"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "4GK000",
+    "description": "Domestic ventilation and air-conditioning appliances"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "4GL000",
+    "description": "Ironing appliances"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "4GM000",
+    "description": "Avent Products, Mother & Child Care products"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "4GZ000",
+    "description": "Remaining domestic appliances"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "4LZ000",
+    "description": "Remaining lighting products"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "4ME200",
+    "description": "Generators, tank units and electrical control circuits"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "4ME400",
+    "description": "X-ray image intensifiers"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "4MH000",
+    "description": "Resale Medical services"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "4MH100",
+    "description": "Multi-vendor services"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "4MH300",
+    "description": "Repair services"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "4MH400",
+    "description": "Installation services"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "4MZ500",
+    "description": "Spare parts and repair parts for medical market products"
+  },
+  {
+    "section": "4.4.3",
+    "leaf_node": "Module",
+    "code": "4ZZ000",
+    "description": "Remaining Product"
+  },
+  {
+    "section": "4.4.4",
+    "leaf_node": "PCB Assembly",
+    "code": "3UM000",
+    "description": "Printed Circuit Board Assemblies for Consumer Products"
+  },
+  {
+    "section": "4.4.4",
+    "leaf_node": "PCB Assembly",
+    "code": "3VF100",
+    "description": "PCBA specials-medical"
+  },
+  {
+    "section": "4.4.4",
+    "leaf_node": "PCB Assembly",
+    "code": "3VF110",
+    "description": "PCBA-medical"
+  },
+  {
+    "section": "4.4.4",
+    "leaf_node": "PCB Assembly",
+    "code": "3VF130",
+    "description": "PCBA unit-medical"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "2SH000",
+    "description": "Mechanical assembly of (mainly) plastic for consumer product"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "2SM000",
+    "description": "Mechanical assembly of (mainly) metal for consumer product"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "2SU000",
+    "description": "Other mechanical assemblies for consumer products"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "2TE110",
+    "description": "Assembly units large"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "2TE120",
+    "description": "Assembly units small"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "2TE210",
+    "description": "Heavy mechatronics"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "2TE220",
+    "description": "Light mechatronics"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "2TE230",
+    "description": "Mechanical Sub-Assemblies"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "2TE240",
+    "description": "Static mechanics"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "2YA100",
+    "description": "Subcontracted coated services"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "2YA300",
+    "description": "Printing on parts"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "2YA900",
+    "description": "Other subcontracted services on parts"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "3UD200",
+    "description": "Customized circuit blocks"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "3UD500",
+    "description": "EM Assembly/Module for Consumer Product, not defined elsewhere"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "3VE520",
+    "description": "High Voltage generators"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "3VE530",
+    "description": "High voltage components"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "3VE610",
+    "description": "Dedicated data communication"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "3VE620",
+    "description": "Dedicated image processing"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "3VE630",
+    "description": "Image handling"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "3VE720",
+    "description": "Detectors"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "3VE730",
+    "description": "Image intensifier"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "3VE760",
+    "description": "Video cameras"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "3VE900",
+    "description": "Other complex components for PMS"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "3VE910",
+    "description": "Other complex PMS X-Ray components"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "3VF140",
+    "description": "Box build-medical"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "3VF150",
+    "description": "Assy with integration of electrical & mech. sub assies-medical"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "3VF300",
+    "description": "Medical User interface assemblies"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "3VF350",
+    "description": "Medical interactive UI assy. cont. display panel, touch syst., GU"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "3VF360",
+    "description": "Med. Simple UI assy. cont. E/M components, character display"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "3VF370",
+    "description": "Medical Barcode reader, Remote control, Foot switch, etc."
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "3VF600",
+    "description": "Medical User interface Components"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "3VF610",
+    "description": "Medical UI: On-off switches"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "3VF630",
+    "description": "Medical UI: track board, joystick"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "3VF690",
+    "description": "Other Medical User Interface Components"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "3ZM000",
+    "description": "Microwave solid state components"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "3ZM100",
+    "description": "Ferrite components (circulators/isolators)"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4GA000",
+    "description": "Men shavers"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4GA800",
+    "description": "Men Shaver Accessories"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4GB000",
+    "description": "Lady shavers"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4GB200",
+    "description": "Hair trimmers"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4GB300",
+    "description": "Depilation appliances"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4GC000",
+    "description": "Personal care appliances; incl toothbrush, dental floss"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4GD000",
+    "description": "Hair care appliances; incl styler, curler"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4GE000",
+    "description": "Kitchen appliance: juicer, mixer, blender, food processor, grinder"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4GF000",
+    "description": "Kitchen appliances: coffee maker, toaster, grill, (air)frier"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4GG000",
+    "description": "Kitchen appliances: rice cooker, water kettle"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4GJ000",
+    "description": "Domestic cleaning appliances"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4GK000",
+    "description": "Domestic ventilation and air-conditioning appliances"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4GL000",
+    "description": "Ironing appliances"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4GM000",
+    "description": "Avent Products, Mother & Child Care products"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4GZ000",
+    "description": "Remaining domestic appliances"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4LZ000",
+    "description": "Remaining lighting products"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4ME100",
+    "description": "X-ray tube assemblies and cables"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4ME200",
+    "description": "Generators, tank units and electrical control circuits"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4ME400",
+    "description": "X-ray image intensifiers"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4MS100",
+    "description": "MR Magnets, related equipment, and accessories"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4MS200",
+    "description": "MR Gradient Coils, related equipment, and accessories"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4MS300",
+    "description": "MR Gradient Amplifiers, related equipment, and accessories"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4MS400",
+    "description": "MR RF Coils, related equipment, and accessories"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4MS500",
+    "description": "MR RF Amplifiers, related equipment, and accessories"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4MS600",
+    "description": "MR Other equipment and accessories"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4MW000",
+    "description": "Civil works for medical market products"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4MW100",
+    "description": "Civil works products"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4MW110",
+    "description": "RF cages"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4MW140",
+    "description": "Climate control"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4MW150",
+    "description": "Chillers products"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4MW160",
+    "description": "Floor Plates"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4MW170",
+    "description": "Chillers Services"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4MW200",
+    "description": "Civil works services"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4MW210",
+    "description": "Civil Works-Architects"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4MW220",
+    "description": "Electrotechnical constructions"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4MW230",
+    "description": "Building constructions"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4MW240",
+    "description": "De-installation Services"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4MW250",
+    "description": "Recycling & Processing Services"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4MZ500",
+    "description": "Spare parts and repair parts for medical market products"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "4ZZ000",
+    "description": "Remaining Product"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "7AM000",
+    "description": "Assembly works"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "7HA200",
+    "description": "Industr. & Prototyping services, Trial prod, machining & treatment"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "7HA900",
+    "description": "Remaining product related services"
+  },
+  {
+    "section": "4.4.6",
+    "leaf_node": "Specific Assembly",
+    "code": "7JA000",
+    "description": "Research at Knowledge Inst., healthcare prof. & related material"
+  },
+  {
+    "section": "4.4.7.2",
+    "leaf_node": "Linear Supply Unit",
+    "code": "3DA100",
+    "description": "Linear power supply unit (AC/DC, AC/AC)"
+  },
+  {
+    "section": "4.4.7.3",
+    "leaf_node": "Switched Supply Unit",
+    "code": "3DA200",
+    "description": "Switched mode power supply unit"
+  },
+  {
+    "section": "4.4.7.3",
+    "leaf_node": "Switched Supply Unit",
+    "code": "3DA300",
+    "description": "Inverter for DC/AC"
+  },
+  {
+    "section": "4.4.7.3",
+    "leaf_node": "Switched Supply Unit",
+    "code": "3DA500",
+    "description": "Converter for DC/DC"
+  },
+  {
+    "section": "4.4.7.3",
+    "leaf_node": "Switched Supply Unit",
+    "code": "3DA900",
+    "description": "Remaining power supply unit"
+  },
+  {
+    "section": "4.4.7.3",
+    "leaf_node": "Switched Supply Unit",
+    "code": "3VF200",
+    "description": "Power supplies inside product-medical"
+  },
+  {
+    "section": "4.4.7.3",
+    "leaf_node": "Switched Supply Unit",
+    "code": "4MW120",
+    "description": "Power supply unit for medical market product"
+  },
+  {
+    "section": "4.4.7.3",
+    "leaf_node": "Switched Supply Unit",
+    "code": "4MW121",
+    "description": "Uninterruptable power supply (UPS)"
+  },
+  {
+    "section": "4.4.7.3",
+    "leaf_node": "Switched Supply Unit",
+    "code": "4MW122",
+    "description": "Voltage stabilisor for medical market product"
+  },
+  {
+    "section": "4.4.7.3",
+    "leaf_node": "Switched Supply Unit",
+    "code": "4MW123",
+    "description": "Power Distribution unit for medical market product"
+  },
+  {
+    "section": "4.5.1",
+    "leaf_node": "Cleaner",
+    "code": "1RZ000",
+    "description": "Remaining Organic chemicals"
+  },
+  {
+    "section": "4.5.1",
+    "leaf_node": "Cleaner",
+    "code": "1ZN100",
+    "description": "Liquid inorganic cleaners (water-based)"
+  },
+  {
+    "section": "4.5.1",
+    "leaf_node": "Cleaner",
+    "code": "1ZN500",
+    "description": "Inorganic cleaners (powders)"
+  },
+  {
+    "section": "4.5.2",
+    "leaf_node": "Flux",
+    "code": "1ZJ300",
+    "description": "Soldering fluxes"
+  },
+  {
+    "section": "4.5.3",
+    "leaf_node": "Glue",
+    "code": "1ZE000",
+    "description": "Adhesives, Sealants related auxiliary materials (hardener)"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1PS000",
+    "description": "Silicon (SI) compounds"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1SA100",
+    "description": "ABS Granules"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1SA900",
+    "description": "ABS basic shape; incl film, sheet, bar/block, tube/sleeve"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1SC000",
+    "description": "Acrylonitrile styrene acrylate (A/S/A)"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1SE000",
+    "description": "Cellulose derivates"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1SG100",
+    "description": "Ethylene vinyl acetate (E/VAC) granules"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1SG900",
+    "description": "Ethylene vinyl acetate basic shape; incl film, bar, tube"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1SL100",
+    "description": "Polyoxymethylene (POM) (polyacetal, polyformaldehyde) granules"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1SL900",
+    "description": "Polyoxymethylene (polyacetal, polyformaldehyd) basic shape"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1SP100",
+    "description": "Polyamide (PA) granules"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1SP900",
+    "description": "Polyamide (PA) basic shape; incl film,sheet,bar,tube/sleeve"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1SR100",
+    "description": "Polybutylene terephthalate (PBT) granules"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1SR900",
+    "description": "Polybutylene terephthalate basic shape; incl film, bar, tube"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1ST100",
+    "description": "Polycarbonate (PC) Granules"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1ST900",
+    "description": "Polycarbonate (PC) basic shape;incl film, sheet, bar, tube"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1SV100",
+    "description": "Polyethylene (PE) granules"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1SV900",
+    "description": "Polyethylene (PE) basic shape;incl film, sheet, bar, tube"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1SW000",
+    "description": "CoPolyester"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1SY100",
+    "description": "Polyethylene terephthalate (PET) granules"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1SY900",
+    "description": "Polyethylene terephthalate (PET) basic shape;incl.film, bar"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1TA100",
+    "description": "Polyimide (PI) granules"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1TA900",
+    "description": "Polyimide (PI) basic shape;incl film,sheet,bar, tube/sleeve"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1TB000",
+    "description": "Liquid crystal polymers (LCP)"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1TC000",
+    "description": "Polyisobutylene (PIB)"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1TE100",
+    "description": "Polymethyl methacrylate (PMMA) granules"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1TE900",
+    "description": "Polymethyl methacrylate (PMMA) basic shape; incl film, bar, tub"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1TG100",
+    "description": "Polyphenylene ether, modified (PPE+PS) granules"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1TG900",
+    "description": "Polyphenylene ether, modif. (PPE+PS) basic shape; incl film, bar"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1TJ100",
+    "description": "Polypropylene (PP) granules"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1TJ900",
+    "description": "Polypropylene (PP) basic shape; incl film, sheet, bar, tube"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1TL100",
+    "description": "Polystyrene (PS)/styrene butadiene (S/B) granules"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1TL900",
+    "description": "Polystyrene/styrene butadiene basic shape; incl film, bar, tube"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1TN100",
+    "description": "Polysulphone (PSU) granules"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1TN900",
+    "description": "Polysulphone (PSU) basic shape; incl film, sheet, bar, tube"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1TP000",
+    "description": "Polytetrafluoroethylene (PTFE)"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1TT000",
+    "description": "Polyvinyl butyral (PVB)"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1TU100",
+    "description": "Polyvinylchloride granules"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1TU900",
+    "description": "Polyvinylchloride remaining shapes"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1UC100",
+    "description": "Styrene acrylonitrile (SAN) granules"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1UC900",
+    "description": "Styrene acrylonitrile basic shape; incl film, sheet,bar,tube"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1UE000",
+    "description": "Thermoplastic blends (granulate)"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1UH000",
+    "description": "Resins"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1UN300",
+    "description": "Epoxy based moulding and casting compounds"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1UN600",
+    "description": "Silicone based moulding and casting compounds"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1UN900",
+    "description": "Moulding compounds Remaining"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1UQ000",
+    "description": "Polyurethane (PUR) / polyetherurethane (PEUR)"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1UU600",
+    "description": "Thermoplastic rubber"
+  },
+  {
+    "section": "4.5.4",
+    "leaf_node": "Granules",
+    "code": "1UZ000",
+    "description": "Remaining synthetic materials (plastics)"
+  },
+  {
+    "section": "4.5.5",
+    "leaf_node": "Lubricants",
+    "code": "1ZC000",
+    "description": "Lubricants, oils, and greases"
+  },
+  {
+    "section": "4.5.6",
+    "leaf_node": "Master Batch",
+    "code": "1ZA300",
+    "description": "Master Batch"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1DA100",
+    "description": "Nickel unalloyed powder"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1FG200",
+    "description": "Platinum Powder"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1KA000",
+    "description": "Radioactive gases, pure and mixtures"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1KB100",
+    "description": "Argon, pure and mixtures"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1KB200",
+    "description": "Helium, pure and mixtures"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1KB300",
+    "description": "Neon, pure and mixtures"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1KB400",
+    "description": "Krypton, pure and mixtures"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1KB500",
+    "description": "Xenon, pure and mixtures"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1KC000",
+    "description": "Other elementary gases and their mixtures"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1KC100",
+    "description": "Air"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1KC200",
+    "description": "Hydrogen, pure and mixtures"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1KC300",
+    "description": "Nitrogen, pure and mixtures"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1KC400",
+    "description": "Oxygen, incl. Mixtures"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1KC500",
+    "description": "Halogens incl. Mixtures"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1KE100",
+    "description": "Gaseous inorganic compounds, Halogens based"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1KE200",
+    "description": "Gaseous inorganic compounds, Nitrogen based"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1KE300",
+    "description": "Gaseous inorganic compounds, Oxygen based"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1KE400",
+    "description": "Gaseous inorganic compounds, Sulphur based"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1KE500",
+    "description": "Carbon monoxide and carbon dioxide"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1KE900",
+    "description": "Remaining gaseous inorganic compounds"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1KF000",
+    "description": "Gaseous inorganic compounds in carrier gas"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1KG100",
+    "description": "Halogenated hydrocarbons"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1KG900",
+    "description": "Remaining gaseous organic compounds"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1MA000",
+    "description": "Aluminium (AL) compounds"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1MB000",
+    "description": "Barium (BA) compounds"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1MC000",
+    "description": "Calcium (CA) compounds"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1MF000",
+    "description": "Iron (FE) compounds"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1MI000",
+    "description": "Indium (IN) compounds"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1ML000",
+    "description": "Lanthanide group compounds"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1MM000",
+    "description": "Magnesium (MG) compounds"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1MN000",
+    "description": "Nickel (NI) compounds"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1MP000",
+    "description": "Potassium (K) compounds"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1MR000",
+    "description": "Strontium (SR) compounds"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1MS000",
+    "description": "Sodium (NA) compounds"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1MT000",
+    "description": "Antimony (SB) compounds"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1MW000",
+    "description": "Tungsten (wolfram  W) compounds"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1MY000",
+    "description": "Yttium (Y) compounds"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1MZ000",
+    "description": "Inorganic metal compounds, remaining"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1NB000",
+    "description": "Fluorescent materials"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1NZ000",
+    "description": "Remaining inorganic chemicals and mixtures thereof"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1PA000",
+    "description": "Ammonium (NH4) compounds"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1PB000",
+    "description": "Boron (B) compounds (B included)"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1PC000",
+    "description": "Carbon (C) compounds, in its different forms (C included)"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1PG000",
+    "description": "Germanium (GE) compounds"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1PH000",
+    "description": "Halogenide compounds"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1PN000",
+    "description": "Nitrogen (N) compounds"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1PO000",
+    "description": "Hydrogen peroxide"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1PP000",
+    "description": "Phosphorus (P) compounds (P included)"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1PS000",
+    "description": "Silicon (SI) compounds"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1PT000",
+    "description": "Sulphur (S) compounds (including sulphur)"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1QA000",
+    "description": "Diamonds, diamonds pastes"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1QB000",
+    "description": "Silica sand"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1QC000",
+    "description": "Calcite"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1QD000",
+    "description": "Dolomite"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1QF000",
+    "description": "Feldspar and Nepheline"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1QZ000",
+    "description": "Remaining minerals"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RA100",
+    "description": "Halogenated hydrocarbons-Aliphatic"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RA200",
+    "description": "Halogenated hydrocarbons-Aromatic"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RA900",
+    "description": "Remaining Halogenated hydrocarbons"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RB100",
+    "description": "Methanol"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RB200",
+    "description": "Ethanol"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RB300",
+    "description": "Isopropanol"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RB400",
+    "description": "Ethylene glycols"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RB500",
+    "description": "Propylene glycols"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RB900",
+    "description": "Remaining Aliphatic alcohols"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RC000",
+    "description": "Aldehydes"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RD100",
+    "description": "Acetone"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RD200",
+    "description": "Methyl-ethylketone (MEK)"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RD300",
+    "description": "Methylisobutylketone (MIBK)"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RD900",
+    "description": "Remaining Ketones"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RE100",
+    "description": "Aliphatic Amines"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RE200",
+    "description": "Aromatic Amines"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RE300",
+    "description": "Aliphatic amides"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RE400",
+    "description": "Aromatic amides"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RF100",
+    "description": "Aliphatic Carboxylic acid"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RF200",
+    "description": "Aromatic Carboxylic acid"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RF900",
+    "description": "Remaining Carboxylic acid"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RG100",
+    "description": "Ethylene glycolethers"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RG200",
+    "description": "Propylene glycolethers"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RG900",
+    "description": "Remaining Ethers"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RH100",
+    "description": "Butyl acetate"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RH200",
+    "description": "Ethyl acetate"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RH300",
+    "description": "Methyl acetate"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RH900",
+    "description": "Esters remaining"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RJ100",
+    "description": "Phenol"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RJ200",
+    "description": "Cresol"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RJ900",
+    "description": "Remaining aromatic alcohols"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RK000",
+    "description": "Amino-acid and proteins"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RL000",
+    "description": "Saccharides and polysaccharides"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RM000",
+    "description": "Nitro and nitroso compounds"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RP000",
+    "description": "Hydroxy-acids and derivates"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RQ000",
+    "description": "Arenes (cyclic unsaturated hydrocarbons)"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RQ100",
+    "description": "Benzene"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RQ200",
+    "description": "Toluene"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RQ300",
+    "description": "Xylene"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RQ400",
+    "description": "Styrene"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RR000",
+    "description": "Epoxides"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RS100",
+    "description": "Hexane"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RS200",
+    "description": "Heptane"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RS300",
+    "description": "Cyclohexane"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RS900",
+    "description": "Remaining Alkanes"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RT000",
+    "description": "Alkynes"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1RZ000",
+    "description": "Remaining Organic chemicals"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1SE000",
+    "description": "Cellulose derivates"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1UH000",
+    "description": "Resins"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1UN300",
+    "description": "Epoxy based moulding and casting compounds"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1UN600",
+    "description": "Silicone based moulding and casting compounds"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1UN900",
+    "description": "Moulding compounds Remaining"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1UQ000",
+    "description": "Polyurethane (PUR) / polyetherurethane (PEUR)"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1US000",
+    "description": "Reaction foam raw materials"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1UU200",
+    "description": "Rubber, synthetic"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1UU600",
+    "description": "Thermoplastic rubber"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1VB000",
+    "description": "Gas obtained from public utilities"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1VC200",
+    "description": "Gaseous alkanes (methane, propane, ethane, butane)"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1VC300",
+    "description": "Gaseous alkenes"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1VC400",
+    "description": "Gaseous car fuels (LPG)"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1VC900",
+    "description": "Remaining gaseous industrial fuels"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1VD000",
+    "description": "Liquid fuels"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1VF000",
+    "description": "Water"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1ZA200",
+    "description": "Dyestuff"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1ZJ000",
+    "description": "Remaining chemicals of organic or inorganic origin"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1ZJ100",
+    "description": "Reproduction and photo chemicals"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1ZJ300",
+    "description": "Soldering fluxes"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1ZJ500",
+    "description": "Soldering pastes"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1ZP100",
+    "description": "Acids"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1ZP500",
+    "description": "Bases"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1ZQ000",
+    "description": "Surface treatment chemicals"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1ZQ100",
+    "description": "Surface treatment chemicals-Galvanic purposes"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1ZQ300",
+    "description": "Etching and pickling agents"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1ZQ500",
+    "description": "Corrosion inhibitors"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1ZQ700",
+    "description": "Surface active agents"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "1ZZ000",
+    "description": "Remaining raw materials not mentioned before"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "2JP000",
+    "description": "Glass powders"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "4MH310",
+    "description": "Cold head Maintenance"
+  },
+  {
+    "section": "4.5.7",
+    "leaf_node": "Other Chemicals",
+    "code": "4MV200",
+    "description": "Helium Incl Services"
+  },
+  {
+    "section": "4.5.8",
+    "leaf_node": "Paint-Lacquers and Inks",
+    "code": "1ZA100",
+    "description": "Printing ink"
+  },
+  {
+    "section": "4.5.8",
+    "leaf_node": "Paint-Lacquers and Inks",
+    "code": "1ZA400",
+    "description": "Pigment suspensions"
+  },
+  {
+    "section": "4.5.8",
+    "leaf_node": "Paint-Lacquers and Inks",
+    "code": "1ZA500",
+    "description": "Industrial lacquer, paint, and enamel"
+  },
+  {
+    "section": "4.5.8",
+    "leaf_node": "Paint-Lacquers and Inks",
+    "code": "1ZA600",
+    "description": "Printing foil"
+  },
+  {
+    "section": "4.5.8",
+    "leaf_node": "Paint-Lacquers and Inks",
+    "code": "1ZA900",
+    "description": "Remaining Lacquer, pigment, print. ink and related material"
+  },
+  {
+    "section": "4.6",
+    "leaf_node": "Computers and Peripherals",
+    "code": "3VE100",
+    "description": "Dedicated professional computers"
+  },
+  {
+    "section": "4.6",
+    "leaf_node": "Computers and Peripherals",
+    "code": "3VF370",
+    "description": "Medical Barcode reader, Remote control, Foot switch, etc."
+  },
+  {
+    "section": "4.6",
+    "leaf_node": "Computers and Peripherals",
+    "code": "4MJ800",
+    "description": "Data processors"
+  },
+  {
+    "section": "4.6",
+    "leaf_node": "Computers and Peripherals",
+    "code": "4MU100",
+    "description": "Medical Printers"
+  },
+  {
+    "section": "4.6",
+    "leaf_node": "Computers and Peripherals",
+    "code": "4MU300",
+    "description": "Medical Monitors"
+  },
+  {
+    "section": "4.6",
+    "leaf_node": "Computers and Peripherals",
+    "code": "4MU310",
+    "description": "Medical Monitor Industry Standard"
+  },
+  {
+    "section": "4.6",
+    "leaf_node": "Computers and Peripherals",
+    "code": "4MU320",
+    "description": "Monitor Medical Standard - PACS, etc."
+  },
+  {
+    "section": "4.6",
+    "leaf_node": "Computers and Peripherals",
+    "code": "4MU330",
+    "description": "Medical Monitor specific to modality"
+  },
+  {
+    "section": "4.6",
+    "leaf_node": "Computers and Peripherals",
+    "code": "4MU390",
+    "description": "Medical Monitor other application PMS"
+  },
+  {
+    "section": "4.6",
+    "leaf_node": "Computers and Peripherals",
+    "code": "4MU400",
+    "description": "Medical Workstations"
+  },
+  {
+    "section": "4.6",
+    "leaf_node": "Computers and Peripherals",
+    "code": "4MU500",
+    "description": "Digital Archive Systems"
+  },
+  {
+    "section": "4.6",
+    "leaf_node": "Computers and Peripherals",
+    "code": "4MU600",
+    "description": "Network Servers"
+  },
+  {
+    "section": "4.6",
+    "leaf_node": "Computers and Peripherals",
+    "code": "4QA000",
+    "description": "Computer systems"
+  },
+  {
+    "section": "4.6",
+    "leaf_node": "Computers and Peripherals",
+    "code": "4QA100",
+    "description": "Computer systems based on microcomputers"
+  },
+  {
+    "section": "4.6",
+    "leaf_node": "Computers and Peripherals",
+    "code": "4QA110",
+    "description": "Personal/ home computers"
+  },
+  {
+    "section": "4.6",
+    "leaf_node": "Computers and Peripherals",
+    "code": "4QA120",
+    "description": "Consumer, Standard, Rugged & Custom Tablets"
+  },
+  {
+    "section": "4.6",
+    "leaf_node": "Computers and Peripherals",
+    "code": "4QA140",
+    "description": "Process- and instrument controllers"
+  },
+  {
+    "section": "4.6",
+    "leaf_node": "Computers and Peripherals",
+    "code": "4QG000",
+    "description": "Disk drive equipment for magnetic disks"
+  },
+  {
+    "section": "4.6",
+    "leaf_node": "Computers and Peripherals",
+    "code": "4QH000",
+    "description": "Digital optical recording (dor) equipment"
+  },
+  {
+    "section": "4.6",
+    "leaf_node": "Computers and Peripherals",
+    "code": "4QJ000",
+    "description": "Magnetic tape drive equipment"
+  },
+  {
+    "section": "4.6",
+    "leaf_node": "Computers and Peripherals",
+    "code": "4QK000",
+    "description": "Printer equipment"
+  },
+  {
+    "section": "4.6",
+    "leaf_node": "Computers and Peripherals",
+    "code": "4QM000",
+    "description": "Keyboard equipment"
+  },
+  {
+    "section": "4.6",
+    "leaf_node": "Computers and Peripherals",
+    "code": "4QP000",
+    "description": "Auxiliary equipment for data communication"
+  },
+  {
+    "section": "4.6",
+    "leaf_node": "Computers and Peripherals",
+    "code": "4QU800",
+    "description": "Disk drive options and accessories"
+  },
+  {
+    "section": "4.6",
+    "leaf_node": "Computers and Peripherals",
+    "code": "4QV800",
+    "description": "Data communication"
+  },
+  {
+    "section": "4.6",
+    "leaf_node": "Computers and Peripherals",
+    "code": "4QY000",
+    "description": "Remaining equipment/material for data & information processing"
+  },
+  {
+    "section": "4.7.1",
+    "leaf_node": "ACDC Adaptors",
+    "code": "3DA100",
+    "description": "Linear power supply unit (AC/DC, AC/AC)"
+  },
+  {
+    "section": "4.7.1",
+    "leaf_node": "ACDC Adaptors",
+    "code": "3DA200",
+    "description": "Switched mode power supply unit"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4GA000",
+    "description": "Men shavers"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4GB000",
+    "description": "Lady shavers"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4GB200",
+    "description": "Hair trimmers"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4GB300",
+    "description": "Depilation appliances"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4GC000",
+    "description": "Personal care appliances; incl toothbrush, dental floss"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4GD000",
+    "description": "Hair care appliances; incl styler, curler"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4GE000",
+    "description": "Kitchen appl: juicer, mixer, blender, food processor, grinder"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4GF000",
+    "description": "Kitchen appliances: coffee maker, toaster, grill, (air)frier"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4GG000",
+    "description": "Kitchen appliances: rice cooker, water kettle"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4GJ000",
+    "description": "Domestic cleaning appliances"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4GK000",
+    "description": "Domestic ventilation and air-conditioning appliances"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4GL000",
+    "description": "Ironing appliances"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4GM000",
+    "description": "Avent Products, Mother & Child Care products"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4GZ000",
+    "description": "Remaining domestic appliances"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4MC000",
+    "description": "X-ray diagnostics (continued)"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4ME820",
+    "description": "Dosimeters"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4ME860",
+    "description": "Sensing and measuring"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4ME870",
+    "description": "Small medical devices"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4ME900",
+    "description": "Medical diagnostic equipment remaining"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4MJ000",
+    "description": "Nuclear medicine"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4MJ600",
+    "description": "In-vitro measuring equipment"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4ML000",
+    "description": "Ultrasonic medical equipment"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4MN000",
+    "description": "Medical electronics"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4MN100",
+    "description": "Patient monitoring"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4MN110",
+    "description": "Audiometry systems"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4MN120",
+    "description": "Telemetry systems"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4MN130",
+    "description": "Pulsoximeters"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4MN141",
+    "description": "Capno-CO2 mainstream sensor-Philips brand (SAP MBP serial nr)"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4MN149",
+    "description": "Capno-CO2 mainstream sensor-other brand (SAP MBP serial nr)"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4MN151",
+    "description": "Capno-CO2 side stream sensor-Philips brand (SAP MBP serial nr)"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4MN152",
+    "description": "Capnotrak-CO2 side stream sensor (SAP MBP serial nr)"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4MN159",
+    "description": "Capno-CO2 side stream sensor-other brand (SAP MBP serial nr)"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4MN200",
+    "description": "Cardiac therapy, defibrillators, pacemakers"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4MN300",
+    "description": "Lung ventilation"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4MN600",
+    "description": "Electrocardiography"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4MQ100",
+    "description": "Electro surgery, physiotherapy"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4MQ200",
+    "description": "Lung function tests and ergometry"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4MT000",
+    "description": "Additional medical equipment"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4MT100",
+    "description": "Laser imager equipment"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4MT600",
+    "description": "Sterilization equipment"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4MT800",
+    "description": "Operating equipment"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4MT810",
+    "description": "Operating lamps"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4MU000",
+    "description": "Medical imaging IT"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4MV600",
+    "description": "Catheters intravascular, incl imaging & atherectomy, incl coronary"
+  },
+  {
+    "section": "4.7.2",
+    "leaf_node": "Products",
+    "code": "4ZZ000",
+    "description": "Remaining Product"
+  },
+  {
+    "section": "4.7.3.1.1",
+    "leaf_node": "Remote Control",
+    "code": "3UM800",
+    "description": "Remote control units"
+  },
+  {
+    "section": "4.7.3.1.1",
+    "leaf_node": "Remote Control",
+    "code": "3UM810",
+    "description": "Remote control transmitters"
+  },
+  {
+    "section": "4.7.3.1.2",
+    "leaf_node": "Other Electrical Accessories",
+    "code": "3UD500",
+    "description": "EM Assembly/Module for Consumer Product, not defined elsewhere"
+  },
+  {
+    "section": "4.7.3.1.2",
+    "leaf_node": "Other Electrical Accessories",
+    "code": "3UH000",
+    "description": "Camera-, optical disk- and other AV module for Consumer Product"
+  },
+  {
+    "section": "4.7.3.1.2",
+    "leaf_node": "Other Electrical Accessories",
+    "code": "4AE600",
+    "description": "Loudspeaker boxes"
+  },
+  {
+    "section": "4.7.3.1.2",
+    "leaf_node": "Other Electrical Accessories",
+    "code": "4GZ000",
+    "description": "Remaining domestic appliances"
+  },
+  {
+    "section": "4.7.3.1.2",
+    "leaf_node": "Other Electrical Accessories",
+    "code": "4MS100",
+    "description": "MR Magnets, related equipment, and accessories"
+  },
+  {
+    "section": "4.7.3.1.2",
+    "leaf_node": "Other Electrical Accessories",
+    "code": "4MS200",
+    "description": "MR Gradient Coils, related equipment, and accessories"
+  },
+  {
+    "section": "4.7.3.1.2",
+    "leaf_node": "Other Electrical Accessories",
+    "code": "4MS300",
+    "description": "MR Gradient Amplifiers, related equipment, and accessories"
+  },
+  {
+    "section": "4.7.3.1.2",
+    "leaf_node": "Other Electrical Accessories",
+    "code": "4MS400",
+    "description": "MR RF Coils, related equipment, and accessories"
+  },
+  {
+    "section": "4.7.3.1.2",
+    "leaf_node": "Other Electrical Accessories",
+    "code": "4MS500",
+    "description": "MR RF Amplifiers, related equipment, and accessories"
+  },
+  {
+    "section": "4.7.3.1.2",
+    "leaf_node": "Other Electrical Accessories",
+    "code": "4MS600",
+    "description": "MR Other equipment and accessories"
+  },
+  {
+    "section": "4.7.3.1.2",
+    "leaf_node": "Other Electrical Accessories",
+    "code": "4MT200",
+    "description": "Injectors"
+  },
+  {
+    "section": "4.7.3.1.2",
+    "leaf_node": "Other Electrical Accessories",
+    "code": "4MW110",
+    "description": "RF cages"
+  },
+  {
+    "section": "4.7.3.1.2",
+    "leaf_node": "Other Electrical Accessories",
+    "code": "4MW140",
+    "description": "Climate control"
+  },
+  {
+    "section": "4.7.3.1.2",
+    "leaf_node": "Other Electrical Accessories",
+    "code": "4MW150",
+    "description": "Chillers products"
+  },
+  {
+    "section": "4.7.3.1.2",
+    "leaf_node": "Other Electrical Accessories",
+    "code": "4MZ500",
+    "description": "Spare parts and repair parts for medical market products"
+  },
+  {
+    "section": "4.7.3.2",
+    "leaf_node": "Mechanical Accessories",
+    "code": "2AA000",
+    "description": "Bending and cutting of metal wire or metal strip"
+  },
+  {
+    "section": "4.7.3.2",
+    "leaf_node": "Mechanical Accessories",
+    "code": "2AM000",
+    "description": "Bending metal tubes and pipes"
+  },
+  {
+    "section": "4.7.3.2",
+    "leaf_node": "Mechanical Accessories",
+    "code": "2BA000",
+    "description": "Stamped part made of steel"
+  },
+  {
+    "section": "4.7.3.2",
+    "leaf_node": "Mechanical Accessories",
+    "code": "2BD000",
+    "description": "Stamped part made of high alloyed steel, alloy element >=5%"
+  },
+  {
+    "section": "4.7.3.2",
+    "leaf_node": "Mechanical Accessories",
+    "code": "2BR000",
+    "description": "Stamped part made of remaining metals"
+  },
+  {
+    "section": "4.7.3.2",
+    "leaf_node": "Mechanical Accessories",
+    "code": "2DB600",
+    "description": "Plastic parts made on universal cutting machines"
+  },
+  {
+    "section": "4.7.3.2",
+    "leaf_node": "Mechanical Accessories",
+    "code": "2DB900",
+    "description": "Non-plastic parts made on universal cutting machines"
+  },
+  {
+    "section": "4.7.3.2",
+    "leaf_node": "Mechanical Accessories",
+    "code": "2EA000",
+    "description": "Inject.mould-extrud-thermoform-3D print-blowing of plastics"
+  },
+  {
+    "section": "4.7.3.2",
+    "leaf_node": "Mechanical Accessories",
+    "code": "2EH000",
+    "description": "Inject. mould of thermoplastics-parts with decorative finish"
+  },
+  {
+    "section": "4.7.3.2",
+    "leaf_node": "Mechanical Accessories",
+    "code": "2EQ000",
+    "description": "Moulding - injection moulding and extruding of rubber"
+  },
+  {
+    "section": "4.7.3.2",
+    "leaf_node": "Mechanical Accessories",
+    "code": "2GA000",
+    "description": "Wooden articles"
+  },
+  {
+    "section": "4.7.3.2",
+    "leaf_node": "Mechanical Accessories",
+    "code": "2GC000",
+    "description": "Textile products"
+  },
+  {
+    "section": "4.7.3.2",
+    "leaf_node": "Mechanical Accessories",
+    "code": "2JC000",
+    "description": "Blown glass"
+  },
+  {
+    "section": "4.7.3.2",
+    "leaf_node": "Mechanical Accessories",
+    "code": "2JZ000",
+    "description": "Remaining glass products"
+  },
+  {
+    "section": "4.7.3.2",
+    "leaf_node": "Mechanical Accessories",
+    "code": "2SH000",
+    "description": "Mechanical assembly of (mainly) plastic for consumer product"
+  },
+  {
+    "section": "4.7.3.2",
+    "leaf_node": "Mechanical Accessories",
+    "code": "2SM000",
+    "description": "Mechanical assembly of (mainly) metal for consumer product"
+  },
+  {
+    "section": "4.7.3.2",
+    "leaf_node": "Mechanical Accessories",
+    "code": "2SU000",
+    "description": "Other mechanical assemblies for consumer products"
+  },
+  {
+    "section": "4.7.3.2",
+    "leaf_node": "Mechanical Accessories",
+    "code": "2ZA000",
+    "description": "Remaining mechanical articles and assemblies"
+  },
+  {
+    "section": "4.7.3.2",
+    "leaf_node": "Mechanical Accessories",
+    "code": "4GA800",
+    "description": "Men Shaver Accessories"
+  },
+  {
+    "section": "4.7.3.2",
+    "leaf_node": "Mechanical Accessories",
+    "code": "4GK710",
+    "description": "Air clean filters"
+  },
+  {
+    "section": "4.7.3.2",
+    "leaf_node": "Mechanical Accessories",
+    "code": "4GM000",
+    "description": "Avent Products, Mother & Child Care products"
+  },
+  {
+    "section": "4.7.3.2",
+    "leaf_node": "Mechanical Accessories",
+    "code": "4HD400",
+    "description": "Carry cases"
+  },
+  {
+    "section": "4.7.3.2",
+    "leaf_node": "Mechanical Accessories",
+    "code": "4MW160",
+    "description": "Floor Plates"
+  },
+  {
+    "section": "4.7.3.2",
+    "leaf_node": "Mechanical Accessories",
+    "code": "4MZ140",
+    "description": "Patient tabletops"
+  },
+  {
+    "section": "4.7.3.2",
+    "leaf_node": "Mechanical Accessories",
+    "code": "4MZ500",
+    "description": "Spare parts and repair parts for medical market products"
+  },
+  {
+    "section": "4.7.4.1",
+    "leaf_node": "Packed Consumer Products",
+    "code": "4GA000",
+    "description": "Men shavers"
+  },
+  {
+    "section": "4.7.4.1",
+    "leaf_node": "Packed Consumer Products",
+    "code": "4GA800",
+    "description": "Men Shaver Accessories"
+  },
+  {
+    "section": "4.7.4.1",
+    "leaf_node": "Packed Consumer Products",
+    "code": "4GB000",
+    "description": "Lady shavers"
+  },
+  {
+    "section": "4.7.4.1",
+    "leaf_node": "Packed Consumer Products",
+    "code": "4GB200",
+    "description": "Hair trimmers"
+  },
+  {
+    "section": "4.7.4.1",
+    "leaf_node": "Packed Consumer Products",
+    "code": "4GB300",
+    "description": "Depilation appliances"
+  },
+  {
+    "section": "4.7.4.1",
+    "leaf_node": "Packed Consumer Products",
+    "code": "4GC000",
+    "description": "Personal care appliances; incl toothbrush, dental floss"
+  },
+  {
+    "section": "4.7.4.1",
+    "leaf_node": "Packed Consumer Products",
+    "code": "4GD000",
+    "description": "Hair care appliances; incl styler, curler"
+  },
+  {
+    "section": "4.7.4.1",
+    "leaf_node": "Packed Consumer Products",
+    "code": "4GE000",
+    "description": "Kitchen appl: juicer, mixer, blender, food processor, grinder"
+  },
+  {
+    "section": "4.7.4.1",
+    "leaf_node": "Packed Consumer Products",
+    "code": "4GF000",
+    "description": "Kitchen appliances: coffee maker, toaster, grill, (air)frier"
+  },
+  {
+    "section": "4.7.4.1",
+    "leaf_node": "Packed Consumer Products",
+    "code": "4GG000",
+    "description": "Kitchen appliances: rice cooker, water kettle"
+  },
+  {
+    "section": "4.7.4.1",
+    "leaf_node": "Packed Consumer Products",
+    "code": "4GJ000",
+    "description": "Domestic cleaning appliances"
+  },
+  {
+    "section": "4.7.4.1",
+    "leaf_node": "Packed Consumer Products",
+    "code": "4GK000",
+    "description": "Domestic ventilation and air-conditioning appliances"
+  },
+  {
+    "section": "4.7.4.1",
+    "leaf_node": "Packed Consumer Products",
+    "code": "4GL000",
+    "description": "Ironing appliances"
+  },
+  {
+    "section": "4.7.4.1",
+    "leaf_node": "Packed Consumer Products",
+    "code": "4GM000",
+    "description": "Avent Products, Mother & Child Care products"
+  },
+  {
+    "section": "4.7.4.1",
+    "leaf_node": "Packed Consumer Products",
+    "code": "4GZ000",
+    "description": "Remaining domestic appliances"
+  },
+  {
+    "section": "4.7.4.1",
+    "leaf_node": "Packed Consumer Products",
+    "code": "4ZZ000",
+    "description": "Remaining Product"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4MC000",
+    "description": "X-ray diagnostics (continued)"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4ME820",
+    "description": "Dosimeters"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4ME860",
+    "description": "Sensing and measuring"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4ME870",
+    "description": "Small medical devices"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4ME900",
+    "description": "Medical diagnostic equipment remaining"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4MJ000",
+    "description": "Nuclear medicine"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4MJ600",
+    "description": "In-vitro measuring equipment"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4ML000",
+    "description": "Ultrasonic medical equipment"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4MN000",
+    "description": "Medical electronics"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4MN100",
+    "description": "Patient monitoring"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4MN110",
+    "description": "Audiometry systems"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4MN120",
+    "description": "Telemetry systems"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4MN130",
+    "description": "Pulsoximeters"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4MN141",
+    "description": "Capno-CO2 mainstream sensor-Philips brand (SAP MBP serial nr)"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4MN149",
+    "description": "Capno-CO2 mainstream sensor-other brand (SAP MBP serial nr)"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4MN151",
+    "description": "Capno-CO2 side stream sensor-Philips brand (SAP MBP serial nr)"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4MN152",
+    "description": "Capnotrak-CO2 side stream sensor (SAP MBP serial nr)"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4MN159",
+    "description": "Capno-CO2 side stream sensor-other brand (SAP MBP serial nr)"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4MN200",
+    "description": "Cardiac therapy, defibrillators, pacemakers"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4MN300",
+    "description": "Lung ventilation"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4MN600",
+    "description": "Electrocardiography"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4MQ100",
+    "description": "Electro surgery, physiotherapy"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4MQ200",
+    "description": "Lung function tests and ergometry"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4MT000",
+    "description": "Additional medical equipment"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4MT100",
+    "description": "Laser imager equipment"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4MT600",
+    "description": "Sterilization equipment"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4MT800",
+    "description": "Operating equipment"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4MT810",
+    "description": "Operating lamps"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4MU000",
+    "description": "Medical imaging IT"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4MV600",
+    "description": "Catheters intravascular, incl imaging & atherectomy, incl coronary"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4MZ000",
+    "description": "Remaining medical re-sales products"
+  },
+  {
+    "section": "4.7.4.2",
+    "leaf_node": "Packed Medical Products",
+    "code": "4ZZ000",
+    "description": "Remaining Product"
+  },
+  {
+    "section": "4.7.5.1",
+    "leaf_node": "Medical Systems",
+    "code": "4ME900",
+    "description": "Medical diagnostic equipment remaining"
+  },
+  {
+    "section": "4.7.5.1",
+    "leaf_node": "Medical Systems",
+    "code": "4MG600",
+    "description": "Treatment planning system"
+  },
+  {
+    "section": "4.7.5.1",
+    "leaf_node": "Medical Systems",
+    "code": "4MN710",
+    "description": "Impedance measuring systems"
+  },
+  {
+    "section": "4.7.5.1",
+    "leaf_node": "Medical Systems",
+    "code": "4MN790",
+    "description": "Remaining physio measuring systems"
+  },
+  {
+    "section": "4.7.5.1",
+    "leaf_node": "Medical Systems",
+    "code": "4MN810",
+    "description": "Hemodynamic systems"
+  },
+  {
+    "section": "4.7.5.1",
+    "leaf_node": "Medical Systems",
+    "code": "4MN890",
+    "description": "Remaining automated catherization systems"
+  },
+  {
+    "section": "4.7.5.1",
+    "leaf_node": "Medical Systems",
+    "code": "4MT900",
+    "description": "Anesthesia systems"
+  },
+  {
+    "section": "4.7.5.1",
+    "leaf_node": "Medical Systems",
+    "code": "4MZ000",
+    "description": "Remaining medical re-sales products"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MA000",
+    "description": "X-ray diagnostics"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MA100",
+    "description": "Dental"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MA400",
+    "description": "General purpose bucky/mobile X-ray units"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MB000",
+    "description": "X-ray diagnostics (continued)"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MB100",
+    "description": "Tomography"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MB200",
+    "description": "Thorax and mass chest"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MB400",
+    "description": "Mammography"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MB600",
+    "description": "Neuro-radiography"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MB800",
+    "description": "Surgery"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MC000",
+    "description": "X-ray diagnostics (continued)"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4ME900",
+    "description": "Medical diagnostic equipment remaining"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MF000",
+    "description": "Systems"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MF100",
+    "description": "Systems for mobiles"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MF200",
+    "description": "Systems for ultrasounds"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MF300",
+    "description": "Systems for URF"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MF400",
+    "description": "Systems for RAD"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MF500",
+    "description": "Systems for mammography"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MF600",
+    "description": "Systems for C/V"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MJ000",
+    "description": "Nuclear medicine"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MJ100",
+    "description": "Radiation monitors, nuclear medicine"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MJ600",
+    "description": "In-vitro measuring equipment"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4ML000",
+    "description": "Ultrasonic medical equipment"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MS000",
+    "description": "Magnetic resonance equipment (medical and bio-applications)"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MS100",
+    "description": "MR Magnets, related equipment, and accessories"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MS200",
+    "description": "MR Gradient Coils, related equipment, and accessories"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MS300",
+    "description": "MR Gradient Amplifiers, related equipment, and accessories"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MS400",
+    "description": "MR RF Coils, related equipment, and accessories"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MS500",
+    "description": "MR RF Amplifiers, related equipment, and accessories"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MS600",
+    "description": "MR Other equipment and accessories"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MT100",
+    "description": "Laser imager equipment"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MT200",
+    "description": "Injectors"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MV600",
+    "description": "Catheters intravascular, incl. imaging & atherectomy, incl. coronary"
+  },
+  {
+    "section": "4.7.5.2",
+    "leaf_node": "Imaging Medical Systems",
+    "code": "4MZ000",
+    "description": "Remaining medical re-sales products"
+  },
+  {
+    "section": "4.7.6",
+    "leaf_node": "Logistic Units",
+    "code": "4GA000",
+    "description": "Men shavers"
+  },
+  {
+    "section": "4.7.6",
+    "leaf_node": "Logistic Units",
+    "code": "4GA800",
+    "description": "Men Shaver Accessories"
+  },
+  {
+    "section": "4.7.6",
+    "leaf_node": "Logistic Units",
+    "code": "4GB000",
+    "description": "Lady shavers"
+  },
+  {
+    "section": "4.7.6",
+    "leaf_node": "Logistic Units",
+    "code": "4GB200",
+    "description": "Hair trimmers"
+  },
+  {
+    "section": "4.7.6",
+    "leaf_node": "Logistic Units",
+    "code": "4GB300",
+    "description": "Depilation appliances"
+  },
+  {
+    "section": "4.7.6",
+    "leaf_node": "Logistic Units",
+    "code": "4GC000",
+    "description": "Personal care appliances; incl toothbrush, dental floss"
+  },
+  {
+    "section": "4.7.6",
+    "leaf_node": "Logistic Units",
+    "code": "4GD000",
+    "description": "Hair care appliances; incl styler, curler"
+  },
+  {
+    "section": "4.7.6",
+    "leaf_node": "Logistic Units",
+    "code": "4GE000",
+    "description": "Kitchen appl: juicer, mixer, blender, food processor, grinder"
+  },
+  {
+    "section": "4.7.6",
+    "leaf_node": "Logistic Units",
+    "code": "4GF000",
+    "description": "Kitchen appliances: coffee maker, toaster, grill, (air)frier"
+  },
+  {
+    "section": "4.7.6",
+    "leaf_node": "Logistic Units",
+    "code": "4GG000",
+    "description": "Kitchen appliances: rice cooker, water kettle"
+  },
+  {
+    "section": "4.7.6",
+    "leaf_node": "Logistic Units",
+    "code": "4GJ000",
+    "description": "Domestic cleaning appliances"
+  },
+  {
+    "section": "4.7.6",
+    "leaf_node": "Logistic Units",
+    "code": "4GK000",
+    "description": "Domestic ventilation and air-conditioning appliances"
+  },
+  {
+    "section": "4.7.6",
+    "leaf_node": "Logistic Units",
+    "code": "4GL000",
+    "description": "Ironing appliances"
+  },
+  {
+    "section": "4.7.6",
+    "leaf_node": "Logistic Units",
+    "code": "4GM000",
+    "description": "Avent Products, Mother & Child Care products"
+  },
+  {
+    "section": "4.7.6",
+    "leaf_node": "Logistic Units",
+    "code": "4GZ000",
+    "description": "Remaining domestic appliances"
+  },
+  {
+    "section": "4.7.6",
+    "leaf_node": "Logistic Units",
+    "code": "4ZZ000",
+    "description": "Remaining Product"
+  },
+  {
+    "section": "4.8",
+    "leaf_node": "Domestic Articles",
+    "code": "8AC100",
+    "description": "Facilities Management Services non-TFM; incl. office supplies"
+  },
+  {
+    "section": "4.9.1",
+    "leaf_node": "Antennas",
+    "code": "3ZB000",
+    "description": "Aerials"
+  },
+  {
+    "section": "4.9.2",
+    "leaf_node": "Batteries",
+    "code": "3DC100",
+    "description": "Batteries, primary / non-rechargeable"
+  },
+  {
+    "section": "4.9.2",
+    "leaf_node": "Batteries",
+    "code": "3DC210",
+    "description": "Batteries, secondary, Pb"
+  },
+  {
+    "section": "4.9.2",
+    "leaf_node": "Batteries",
+    "code": "3DC220",
+    "description": "Batteries, secondary, NiCd"
+  },
+  {
+    "section": "4.9.2",
+    "leaf_node": "Batteries",
+    "code": "3DC230",
+    "description": "Batteries, secondary, NiMH"
+  },
+  {
+    "section": "4.9.2",
+    "leaf_node": "Batteries",
+    "code": "3DC240",
+    "description": "Batteries, secondary, Li-ion"
+  },
+  {
+    "section": "4.9.2",
+    "leaf_node": "Batteries",
+    "code": "3DC260",
+    "description": "Batteries, secondary, Li-Polymer"
+  },
+  {
+    "section": "4.9.2",
+    "leaf_node": "Batteries",
+    "code": "3DC290",
+    "description": "Batteries, secondary, remaining"
+  },
+  {
+    "section": "4.9.3",
+    "leaf_node": "Beads",
+    "code": "2HH000",
+    "description": "Miscellaneous small ferrite products"
+  },
+  {
+    "section": "4.9.3",
+    "leaf_node": "Beads",
+    "code": "3SD700",
+    "description": "Bead inductors leaded"
+  },
+  {
+    "section": "4.9.3",
+    "leaf_node": "Beads",
+    "code": "3SD800",
+    "description": "Bead inductors SMD"
+  },
+  {
+    "section": "4.9.4",
+    "leaf_node": "Deflection Unit",
+    "code": "2HE000",
+    "description": "Yoke rings"
+  },
+  {
+    "section": "4.9.4",
+    "leaf_node": "Deflection Unit",
+    "code": "3SA000",
+    "description": "Deflection devices for cathode ray tubes (CRT)"
+  },
+  {
+    "section": "4.9.5",
+    "leaf_node": "Delay Lines",
+    "code": "3LY000",
+    "description": "Delay lines"
+  },
+  {
+    "section": "4.9.6",
+    "leaf_node": "Filters",
+    "code": "3SL100",
+    "description": "RC networks leaded"
+  },
+  {
+    "section": "4.9.6",
+    "leaf_node": "Filters",
+    "code": "3SL200",
+    "description": "RC networks SMD"
+  },
+  {
+    "section": "4.9.6",
+    "leaf_node": "Filters",
+    "code": "3SL300",
+    "description": "LC networks leaded"
+  },
+  {
+    "section": "4.9.6",
+    "leaf_node": "Filters",
+    "code": "3SL400",
+    "description": "LC networks SMD"
+  },
+  {
+    "section": "4.9.6",
+    "leaf_node": "Filters",
+    "code": "3SL500",
+    "description": "LCR networks leaded"
+  },
+  {
+    "section": "4.9.6",
+    "leaf_node": "Filters",
+    "code": "3SL600",
+    "description": "LCR networks SMD"
+  },
+  {
+    "section": "4.9.6",
+    "leaf_node": "Filters",
+    "code": "3SL700",
+    "description": "Filters ai + emi leaded"
+  },
+  {
+    "section": "4.9.6",
+    "leaf_node": "Filters",
+    "code": "3SL800",
+    "description": "Filters ai + emi SMD"
+  },
+  {
+    "section": "4.9.6",
+    "leaf_node": "Filters",
+    "code": "3TR900",
+    "description": "Remaining piezo ceramic electr components and devices"
+  },
+  {
+    "section": "4.9.6",
+    "leaf_node": "Filters",
+    "code": "3TT000",
+    "description": "Surface acoustic wave filters/resonators"
+  },
+  {
+    "section": "4.9.7",
+    "leaf_node": "Flat Display Panel",
+    "code": "3CG000",
+    "description": "OLED / Polymer LED display"
+  },
+  {
+    "section": "4.9.7",
+    "leaf_node": "Flat Display Panel",
+    "code": "3CK000",
+    "description": "Liquid crystal display screens for monitors."
+  },
+  {
+    "section": "4.9.7",
+    "leaf_node": "Flat Display Panel",
+    "code": "3CM000",
+    "description": "Liquid crystal display screens for televisions."
+  },
+  {
+    "section": "4.9.7",
+    "leaf_node": "Flat Display Panel",
+    "code": "3CP000",
+    "description": "Liquid crystal display (LCD) for user-interface"
+  },
+  {
+    "section": "4.9.7",
+    "leaf_node": "Flat Display Panel",
+    "code": "3CU000",
+    "description": "EL luminescence, chromic, fluorescent, gas discharge display"
+  },
+  {
+    "section": "4.9.7",
+    "leaf_node": "Flat Display Panel",
+    "code": "3KZ000",
+    "description": "Plasma display panels"
+  },
+  {
+    "section": "4.9.7",
+    "leaf_node": "Flat Display Panel",
+    "code": "3VF700",
+    "description": "Medical Display Components"
+  },
+  {
+    "section": "4.9.7",
+    "leaf_node": "Flat Display Panel",
+    "code": "3VF710",
+    "description": "Medical display panels (LCD, CRT, OLED, etc.)"
+  },
+  {
+    "section": "4.9.7",
+    "leaf_node": "Flat Display Panel",
+    "code": "3VF720",
+    "description": "Medical inverter for display panel"
+  },
+  {
+    "section": "4.9.7",
+    "leaf_node": "Flat Display Panel",
+    "code": "3VF730",
+    "description": "Medical backlight for display panel"
+  },
+  {
+    "section": "4.9.7",
+    "leaf_node": "Flat Display Panel",
+    "code": "3VF740",
+    "description": "Medical touch system for display panel"
+  },
+  {
+    "section": "4.9.8",
+    "leaf_node": "Fuses",
+    "code": "3PP400",
+    "description": "Fuses"
+  },
+  {
+    "section": "4.9.9",
+    "leaf_node": "Lamps",
+    "code": "4LA000",
+    "description": "Incandescent and halogen lamps, standard"
+  },
+  {
+    "section": "4.9.9",
+    "leaf_node": "Lamps",
+    "code": "4LF000",
+    "description": "Gas discharge lamps"
+  },
+  {
+    "section": "4.9.9",
+    "leaf_node": "Lamps",
+    "code": "4LG000",
+    "description": "TL lamps"
+  },
+  {
+    "section": "4.9.9",
+    "leaf_node": "Lamps",
+    "code": "4LZ000",
+    "description": "Remaining lighting products"
+  },
+  {
+    "section": "4.9.10",
+    "leaf_node": "Mains Filter",
+    "code": "3SL700",
+    "description": "Filters ai + emi leaded"
+  },
+  {
+    "section": "4.9.10",
+    "leaf_node": "Mains Filter",
+    "code": "3SL800",
+    "description": "Filters ai + emi SMD"
+  },
+  {
+    "section": "4.9.11",
+    "leaf_node": "Picture Tube",
+    "code": "3KL000",
+    "description": "Industrial cathode ray tubes"
+  },
+  {
+    "section": "4.9.11",
+    "leaf_node": "Picture Tube",
+    "code": "3KS000",
+    "description": "Ctv picture tubes 4:3 conventional"
+  },
+  {
+    "section": "4.9.11",
+    "leaf_node": "Picture Tube",
+    "code": "3KT000",
+    "description": "Ctv picture tubes 4:3 fine pitch"
+  },
+  {
+    "section": "4.9.11",
+    "leaf_node": "Picture Tube",
+    "code": "3KV000",
+    "description": "Ctv picture tubes, 4:3 flat square-super flat-real flat"
+  },
+  {
+    "section": "4.9.11",
+    "leaf_node": "Picture Tube",
+    "code": "3KW000",
+    "description": "Ctv picture tubes, 16:9 flat square-super flat-real flat"
+  },
+  {
+    "section": "4.9.12",
+    "leaf_node": "Spark Gaps",
+    "code": "3LS000",
+    "description": "Surge protectors"
+  },
+  {
+    "section": "4.9.13",
+    "leaf_node": "Transformers",
+    "code": "3SB000",
+    "description": "High voltage transformers"
+  },
+  {
+    "section": "4.9.13",
+    "leaf_node": "Transformers",
+    "code": "3SG000",
+    "description": "Iron laminated core transformers (E/E, E/I, M/M, M/I and F)"
+  },
+  {
+    "section": "4.9.13",
+    "leaf_node": "Transformers",
+    "code": "3SJ000",
+    "description": "Ferroxcube transformers"
+  },
+  {
+    "section": "4.9.13",
+    "leaf_node": "Transformers",
+    "code": "3SK000",
+    "description": "Remaining transformers"
+  },
+  {
+    "section": "4.9.13",
+    "leaf_node": "Transformers",
+    "code": "3TR900",
+    "description": "Remaining piezo ceramic electr. components and devices"
+  },
+  {
+    "section": "4.9.14",
+    "leaf_node": "Triggers",
+    "code": "3AP000",
+    "description": "Thyristors"
+  },
+  {
+    "section": "4.9.14",
+    "leaf_node": "Triggers",
+    "code": "3AQ000",
+    "description": "Triacs /solid state relays"
+  },
+  {
+    "section": "4.9.14",
+    "leaf_node": "Triggers",
+    "code": "3AT000",
+    "description": "Trigger devices-DIAC"
+  },
+  {
+    "section": "4.9.15",
+    "leaf_node": "Tuners",
+    "code": "3TW000",
+    "description": "Uhf/vhf - tv tuner combinations"
+  },
+  {
+    "section": "4.9.15",
+    "leaf_node": "Tuners",
+    "code": "3TZ000",
+    "description": "Radio (HF) tuners"
+  },
+  {
+    "section": "4.9.16.1",
+    "leaf_node": "Variable Capacitor",
+    "code": "3NT000",
+    "description": "Variable capacitors and trimmers"
+  },
+  {
+    "section": "4.9.16.2.1",
+    "leaf_node": "Fixed Ceramic Capacitor",
+    "code": "3MR000",
+    "description": "Monolayer ceramic capacitors"
+  },
+  {
+    "section": "4.9.16.2.1",
+    "leaf_node": "Fixed Ceramic Capacitor",
+    "code": "3MS000",
+    "description": "Ceramic multilayer chip capacitors, without leads"
+  },
+  {
+    "section": "4.9.16.2.1",
+    "leaf_node": "Fixed Ceramic Capacitor",
+    "code": "3MW000",
+    "description": "Ceramic feed through capacitors"
+  },
+  {
+    "section": "4.9.16.2.1",
+    "leaf_node": "Fixed Ceramic Capacitor",
+    "code": "3MZ000",
+    "description": "Remaining ceramic capacitors"
+  },
+  {
+    "section": "4.9.16.2.2",
+    "leaf_node": "Fixed Electrolytic Capacitor",
+    "code": "3NA000",
+    "description": "Electrolytic capacitor, axial"
+  },
+  {
+    "section": "4.9.16.2.2",
+    "leaf_node": "Fixed Electrolytic Capacitor",
+    "code": "3NB000",
+    "description": "Electrolytic capacitor, radial, height >=11mm"
+  },
+  {
+    "section": "4.9.16.2.2",
+    "leaf_node": "Fixed Electrolytic Capacitor",
+    "code": "3NC000",
+    "description": "Electrolytic capacitor, radial, height <11mm"
+  },
+  {
+    "section": "4.9.16.2.2",
+    "leaf_node": "Fixed Electrolytic Capacitor",
+    "code": "3ND000",
+    "description": "Electrolytic capacitor, SMD, wet aluminum"
+  },
+  {
+    "section": "4.9.16.2.2",
+    "leaf_node": "Fixed Electrolytic Capacitor",
+    "code": "3NF000",
+    "description": "Electrolytic capacitor large can; incl snap-in/lug/screw-term"
+  },
+  {
+    "section": "4.9.16.2.2",
+    "leaf_node": "Fixed Electrolytic Capacitor",
+    "code": "3NH000",
+    "description": "Electrolytic capacitor solid aluminum and polymer"
+  },
+  {
+    "section": "4.9.16.2.2",
+    "leaf_node": "Fixed Electrolytic Capacitor",
+    "code": "3NJ000",
+    "description": "Electrolytic capacitor Tantalum"
+  },
+  {
+    "section": "4.9.16.2.2",
+    "leaf_node": "Fixed Electrolytic Capacitor",
+    "code": "3NK000",
+    "description": "Double layer capacitors"
+  },
+  {
+    "section": "4.9.16.2.2",
+    "leaf_node": "Fixed Electrolytic Capacitor",
+    "code": "3NM000",
+    "description": "Electrolytic capacitor remaining"
+  },
+  {
+    "section": "4.9.16.2.3",
+    "leaf_node": "Fixed Film Capacitor",
+    "code": "3MA000",
+    "description": "Film capacitors polyester metallized (MKT)"
+  },
+  {
+    "section": "4.9.16.2.3",
+    "leaf_node": "Fixed Film Capacitor",
+    "code": "3ME000",
+    "description": "Film capacitors polypropylene metallized (MKP)"
+  },
+  {
+    "section": "4.9.16.2.3",
+    "leaf_node": "Fixed Film Capacitor",
+    "code": "3MK000",
+    "description": "Film capacitors other dielectricum"
+  },
+  {
+    "section": "4.9.16.2.4",
+    "leaf_node": "Network Capacitor",
+    "code": "3NE000",
+    "description": "Capacitor networks"
+  },
+  {
+    "section": "4.9.17.1",
+    "leaf_node": "Fixed Coils",
+    "code": "3SD900",
+    "description": "Other Fixed coils SMD or axial leaded"
+  },
+  {
+    "section": "4.9.17.1",
+    "leaf_node": "Fixed Coils",
+    "code": "3SE000",
+    "description": "Fixed coils radial leaded"
+  },
+  {
+    "section": "4.9.17.1",
+    "leaf_node": "Fixed Coils",
+    "code": "3SM000",
+    "description": "X-Ray wire wound components"
+  },
+  {
+    "section": "4.9.17.1",
+    "leaf_node": "Fixed Coils",
+    "code": "3SZ000",
+    "description": "Remaining Electric and Electromechanical inductive component"
+  },
+  {
+    "section": "4.9.17.2",
+    "leaf_node": "Variable Coils",
+    "code": "3SC000",
+    "description": "Adjustable coils"
+  },
+  {
+    "section": "4.9.18.1",
+    "leaf_node": "Rectifier Diodes",
+    "code": "3AF000",
+    "description": "Medium power rectifier diodes (p > 0.6W , not heatsinkable)"
+  },
+  {
+    "section": "4.9.18.1",
+    "leaf_node": "Rectifier Diodes",
+    "code": "3AH000",
+    "description": "Eht rectifier diodes (single stack)"
+  },
+  {
+    "section": "4.9.18.1",
+    "leaf_node": "Rectifier Diodes",
+    "code": "3AJ000",
+    "description": "Diode assemblies"
+  },
+  {
+    "section": "4.9.18.1",
+    "leaf_node": "Rectifier Diodes",
+    "code": "3AL000",
+    "description": "Power rectifier diodes (heatsinkable)"
+  },
+  {
+    "section": "4.9.18.2",
+    "leaf_node": "Signal Diodes",
+    "code": "3AA200",
+    "description": "Small signal switch diodes; excl schottky barrier diodes"
+  },
+  {
+    "section": "4.9.18.2",
+    "leaf_node": "Signal Diodes",
+    "code": "3AA400",
+    "description": "Schottky barrier diodes"
+  },
+  {
+    "section": "4.9.18.3",
+    "leaf_node": "Varicap Diodes",
+    "code": "3AB000",
+    "description": "Small signal tuning and band switching diodes (P<0.6W)"
+  },
+  {
+    "section": "4.9.18.4",
+    "leaf_node": "Voltage Surge/Suppressor",
+    "code": "3AG000",
+    "description": "Power regulator diodes, transient suppressor diodes (p>0.6W)"
+  },
+  {
+    "section": "4.9.18.5",
+    "leaf_node": "Zener Diodes",
+    "code": "3AC000",
+    "description": "Small signal regulator / reference diodes (p < 0.6W)"
+  },
+  {
+    "section": "4.9.18.5",
+    "leaf_node": "Zener Diodes",
+    "code": "3AG000",
+    "description": "Power regulator diodes, transient suppressor diodes (p>0.6W)"
+  },
+  {
+    "section": "4.9.19.1",
+    "leaf_node": "A/D-D/A Converters",
+    "code": "3JA200",
+    "description": "IC data converter; incl. AD-, DA-converter"
+  },
+  {
+    "section": "4.9.19.2",
+    "leaf_node": "Integrated Circuit - Not Classified",
+    "code": "3JJ000",
+    "description": "IC, other dedicated function; incl interface, signal processor"
+  },
+  {
+    "section": "4.9.19.3",
+    "leaf_node": "Memory IC",
+    "code": "3JB000",
+    "description": "IC memory; incl. Flash, ((EE/UV)P)ROM, (S/D)RAM"
+  },
+  {
+    "section": "4.9.19.4",
+    "leaf_node": "Microcontroller/Microprocessor IC",
+    "code": "3JE000",
+    "description": "IC, microprocessor/ microcomputer/ microcontroller"
+  },
+  {
+    "section": "4.9.19.5",
+    "leaf_node": "Other/Special IC",
+    "code": "3JJ000",
+    "description": "IC, other dedicated function; incl interface, signal processor"
+  },
+  {
+    "section": "4.9.19.5",
+    "leaf_node": "Other/Special IC",
+    "code": "3VE300",
+    "description": "ASICS development"
+  },
+  {
+    "section": "4.9.19.5",
+    "leaf_node": "Other/Special IC",
+    "code": "3VE400",
+    "description": "ASICS Foundry only"
+  },
+  {
+    "section": "4.9.19.5",
+    "leaf_node": "Other/Special IC",
+    "code": "3WB000",
+    "description": "Thick film circuits"
+  },
+  {
+    "section": "4.9.19.6",
+    "leaf_node": "Power Supply IC",
+    "code": "3JA300",
+    "description": "IC fixed voltage regulator, non-switching"
+  },
+  {
+    "section": "4.9.19.6",
+    "leaf_node": "Power Supply IC",
+    "code": "3JA400",
+    "description": "IC adjustable voltage regulator, non-switching"
+  },
+  {
+    "section": "4.9.19.6",
+    "leaf_node": "Power Supply IC",
+    "code": "3JA700",
+    "description": "IC voltage sensor/detector"
+  },
+  {
+    "section": "4.9.19.6",
+    "leaf_node": "Power Supply IC",
+    "code": "3JA800",
+    "description": "IC voltage regulator, switching"
+  },
+  {
+    "section": "4.9.19.7",
+    "leaf_node": "Programmable Logic IC",
+    "code": "3JD000",
+    "description": "IC programmable and programmed logic; incl. PLD, EPLD, FPGA"
+  },
+  {
+    "section": "4.9.19.8",
+    "leaf_node": "Standard Linear IC",
+    "code": "3JA100",
+    "description": "IC operational amplifier (OP-AMP)"
+  },
+  {
+    "section": "4.9.19.8",
+    "leaf_node": "Standard Linear IC",
+    "code": "3JA500",
+    "description": "IC voltage comparator"
+  },
+  {
+    "section": "4.9.19.9",
+    "leaf_node": "Standard Logic IC",
+    "code": "3JC000",
+    "description": "IC standard logic; incl. CMOS, Bi-CMOS, Bipolar 74-families"
+  },
+  {
+    "section": "4.9.20.1",
+    "leaf_node": "Photo Coupler",
+    "code": "3CJ000",
+    "description": "Photo couplers"
+  },
+  {
+    "section": "4.9.20.2.1",
+    "leaf_node": "Infrared Light Emitting Diodes",
+    "code": "3CC000",
+    "description": "Light emitting diodes (led), infra-red"
+  },
+  {
+    "section": "4.9.20.2.2",
+    "leaf_node": "Lasers",
+    "code": "3CL000",
+    "description": "Laser and fiber optic light sources"
+  },
+  {
+    "section": "4.9.20.2.2",
+    "leaf_node": "Lasers",
+    "code": "3CL500",
+    "description": "Collimator systems"
+  },
+  {
+    "section": "4.9.20.2.2",
+    "leaf_node": "Lasers",
+    "code": "3VE830",
+    "description": "Optic lasers"
+  },
+  {
+    "section": "4.9.20.2.3",
+    "leaf_node": "Light Emitting Diodes",
+    "code": "3CE000",
+    "description": "Light emitting diodes (led), visible light"
+  },
+  {
+    "section": "4.9.20.2.3",
+    "leaf_node": "Light Emitting Diodes",
+    "code": "3CH000",
+    "description": "LED segment Displays"
+  },
+  {
+    "section": "4.9.20.3",
+    "leaf_node": "Photo Sensor",
+    "code": "3CA000",
+    "description": "Photosensitive semiconductors"
+  },
+  {
+    "section": "4.9.20.3",
+    "leaf_node": "Photo Sensor",
+    "code": "3CR100",
+    "description": "Sensor elements; incl. SMD"
+  },
+  {
+    "section": "4.9.20.3",
+    "leaf_node": "Photo Sensor",
+    "code": "3CR300",
+    "description": "Sensor modules"
+  },
+  {
+    "section": "4.9.20.3",
+    "leaf_node": "Photo Sensor",
+    "code": "3CY000",
+    "description": "Remaining optoelectronic devices"
+  },
+  {
+    "section": "4.9.20.3",
+    "leaf_node": "Photo Sensor",
+    "code": "3UM830",
+    "description": "Remote control receivers"
+  },
+  {
+    "section": "4.9.21.1",
+    "leaf_node": "Ceramic Resonator",
+    "code": "3TR100",
+    "description": "Ceramic resonators"
+  },
+  {
+    "section": "4.9.21.2",
+    "leaf_node": "Piezo-Electric Crystal",
+    "code": "3TS000",
+    "description": "Piezoelectric quartz device; incl crystal, crystal oscillator"
+  },
+  {
+    "section": "4.9.21.3",
+    "leaf_node": "Transducer",
+    "code": "3ZZ100",
+    "description": "Acoustic indicators (buzzer)"
+  },
+  {
+    "section": "4.9.22.1",
+    "leaf_node": "Variable Resistors",
+    "code": "3LG000",
+    "description": "Carbon control pot meter, rotary"
+  },
+  {
+    "section": "4.9.22.1",
+    "leaf_node": "Variable Resistors",
+    "code": "3LH000",
+    "description": "Carbon control pot meter, slide"
+  },
+  {
+    "section": "4.9.22.1",
+    "leaf_node": "Variable Resistors",
+    "code": "3LK000",
+    "description": "Carbon preset pot meters"
+  },
+  {
+    "section": "4.9.22.1",
+    "leaf_node": "Variable Resistors",
+    "code": "3LL000",
+    "description": "Cermet preset pot meters"
+  },
+  {
+    "section": "4.9.22.1",
+    "leaf_node": "Variable Resistors",
+    "code": "3LM000",
+    "description": "Variable resistors, wire wound"
+  },
+  {
+    "section": "4.9.22.1",
+    "leaf_node": "Variable Resistors",
+    "code": "3LV000",
+    "description": "Multiturn pot meters"
+  },
+  {
+    "section": "4.9.22.1",
+    "leaf_node": "Variable Resistors",
+    "code": "3LW000",
+    "description": "Focus pot meters"
+  },
+  {
+    "section": "4.9.22.2.1",
+    "leaf_node": "Linear Resistors",
+    "code": "3LA000",
+    "description": "Fixed leaded resistors <1W, carbon film, carbon composition"
+  },
+  {
+    "section": "4.9.22.2.1",
+    "leaf_node": "Linear Resistors",
+    "code": "3LB000",
+    "description": "Fixed leaded resistors <1W, metal film, metal glaze, fusible"
+  },
+  {
+    "section": "4.9.22.2.1",
+    "leaf_node": "Linear Resistors",
+    "code": "3LC000",
+    "description": "Fixed power resistors, (power >=1W), non-wire wound"
+  },
+  {
+    "section": "4.9.22.2.1",
+    "leaf_node": "Linear Resistors",
+    "code": "3LD000",
+    "description": "Chip resistors"
+  },
+  {
+    "section": "4.9.22.2.1",
+    "leaf_node": "Linear Resistors",
+    "code": "3LF000",
+    "description": "Fixed power resistors, (power >=1W), wire wound"
+  },
+  {
+    "section": "4.9.22.2.2",
+    "leaf_node": "Network Resistors",
+    "code": "3LE000",
+    "description": "Resistor networks"
+  },
+  {
+    "section": "4.9.22.3.1",
+    "leaf_node": "LDR Resistors",
+    "code": "3LT000",
+    "description": "LDR resistors"
+  },
+  {
+    "section": "4.9.22.3.2",
+    "leaf_node": "NTC Resistors",
+    "code": "3LR000",
+    "description": "Thermistors, NTC"
+  },
+  {
+    "section": "4.9.22.3.3",
+    "leaf_node": "PTC Resistors",
+    "code": "3LP000",
+    "description": "Nonlinear resistors, ptc thermistors"
+  },
+  {
+    "section": "4.9.22.3.4",
+    "leaf_node": "VDR Resistors",
+    "code": "3LQ000",
+    "description": "Varistors (VDR)"
+  },
+  {
+    "section": "4.9.23.1",
+    "leaf_node": "Bipolar",
+    "code": "3BA000",
+    "description": "Bipolar transistor small sig-low volt:<200V,<1W; incl darlington"
+  },
+  {
+    "section": "4.9.23.1",
+    "leaf_node": "Bipolar",
+    "code": "3BD000",
+    "description": "Bipolar transistors small signal high voltage (>=200V, <1W)"
+  },
+  {
+    "section": "4.9.23.1",
+    "leaf_node": "Bipolar",
+    "code": "3BM000",
+    "description": "Bipolar power transistors, medium voltage (<200V, >=1W)"
+  },
+  {
+    "section": "4.9.23.1",
+    "leaf_node": "Bipolar",
+    "code": "3BN000",
+    "description": "Bipolar power transistors, high voltage (>200V, >=1W)"
+  },
+  {
+    "section": "4.9.23.2",
+    "leaf_node": "FET",
+    "code": "3BJ000",
+    "description": "Small signal field effect transistor (junction, MOS, IGBT;<1W)"
+  },
+  {
+    "section": "4.9.23.2",
+    "leaf_node": "FET",
+    "code": "3BP100",
+    "description": "Power Mos transistors (>=1W)"
+  },
+  {
+    "section": "4.9.23.3",
+    "leaf_node": "IGBT",
+    "code": "3BP300",
+    "description": "Insulated gate bipolar transistors (>=1W)"
+  },
+  {
+    "section": "4.9.24.1",
+    "leaf_node": "Flow Sensor",
+    "code": "3CR100",
+    "description": "Sensor elements; incl. SMD"
+  },
+  {
+    "section": "4.9.24.1",
+    "leaf_node": "Flow Sensor",
+    "code": "3CR300",
+    "description": "Sensor modules"
+  },
+  {
+    "section": "4.9.24.1",
+    "leaf_node": "Flow Sensor",
+    "code": "3ZZ000",
+    "description": "Remaining electronical, electrical, or electromechanical parts/assemblies"
+  },
+  {
+    "section": "4.9.24.2",
+    "leaf_node": "Gas Sensor",
+    "code": "3CR100",
+    "description": "Sensor elements; incl. SMD"
+  },
+  {
+    "section": "4.9.24.2",
+    "leaf_node": "Gas Sensor",
+    "code": "3CR300",
+    "description": "Sensor modules"
+  },
+  {
+    "section": "4.9.24.2",
+    "leaf_node": "Gas Sensor",
+    "code": "3ZZ000",
+    "description": "Remaining electronical, electrical, or electromechanical parts/assemblies"
+  },
+  {
+    "section": "4.9.24.3",
+    "leaf_node": "Humidity Sensor",
+    "code": "3CR100",
+    "description": "Sensor elements; incl. SMD"
+  },
+  {
+    "section": "4.9.24.3",
+    "leaf_node": "Humidity Sensor",
+    "code": "3CR300",
+    "description": "Sensor modules"
+  },
+  {
+    "section": "4.9.24.3",
+    "leaf_node": "Humidity Sensor",
+    "code": "3ZZ000",
+    "description": "Remaining electronical, electrical, or electromechanical parts/assemblies"
+  },
+  {
+    "section": "4.9.24.4",
+    "leaf_node": "Motion Sensor",
+    "code": "3CR100",
+    "description": "Sensor elements; incl. SMD"
+  },
+  {
+    "section": "4.9.24.4",
+    "leaf_node": "Motion Sensor",
+    "code": "3CR300",
+    "description": "Sensor modules"
+  },
+  {
+    "section": "4.9.24.4",
+    "leaf_node": "Motion Sensor",
+    "code": "3ZZ000",
+    "description": "Remaining electronical, electrical, or electromechanical parts/assemblies"
+  },
+  {
+    "section": "4.9.24.4",
+    "leaf_node": "Motion Sensor",
+    "code": "3SW800",
+    "description": "Motion Sensors & Encoders"
+  },
+  {
+    "section": "4.9.24.5",
+    "leaf_node": "Optical Sensor",
+    "code": "3CR100",
+    "description": "Sensor elements; incl. SMD"
+  },
+  {
+    "section": "4.9.24.5",
+    "leaf_node": "Optical Sensor",
+    "code": "3CR300",
+    "description": "Sensor modules"
+  },
+  {
+    "section": "4.9.24.5",
+    "leaf_node": "Optical Sensor",
+    "code": "3ZZ000",
+    "description": "Remaining electronical, electrical, or electromechanical parts/assemblies"
+  },
+  {
+    "section": "4.9.24.5",
+    "leaf_node": "Optical Sensor",
+    "code": "3CA000",
+    "description": "Photosensitive semiconductors"
+  },
+  {
+    "section": "4.9.24.5",
+    "leaf_node": "Optical Sensor",
+    "code": "3CY000",
+    "description": "Remaining optoelectronic devices"
+  },
+  {
+    "section": "4.9.24.5",
+    "leaf_node": "Optical Sensor",
+    "code": "3VE720",
+    "description": "Detectors"
+  },
+  {
+    "section": "4.9.24.6",
+    "leaf_node": "Position Sensor",
+    "code": "3CR100",
+    "description": "Sensor elements; incl. SMD"
+  },
+  {
+    "section": "4.9.24.6",
+    "leaf_node": "Position Sensor",
+    "code": "3CR300",
+    "description": "Sensor modules"
+  },
+  {
+    "section": "4.9.24.6",
+    "leaf_node": "Position Sensor",
+    "code": "3ZZ000",
+    "description": "Remaining electronical, electrical, or electromechanical parts/assemblies"
+  },
+  {
+    "section": "4.9.24.7",
+    "leaf_node": "Pressure Sensor",
+    "code": "3CR100",
+    "description": "Sensor elements; incl. SMD"
+  },
+  {
+    "section": "4.9.24.7",
+    "leaf_node": "Pressure Sensor",
+    "code": "3CR300",
+    "description": "Sensor modules"
+  },
+  {
+    "section": "4.9.24.7",
+    "leaf_node": "Pressure Sensor",
+    "code": "3ZZ000",
+    "description": "Remaining electronical, electrical, or electromechanical parts/assemblies"
+  },
+  {
+    "section": "4.9.24.8",
+    "leaf_node": "Proximity Sensor",
+    "code": "3CR100",
+    "description": "Sensor elements; incl. SMD"
+  },
+  {
+    "section": "4.9.24.8",
+    "leaf_node": "Proximity Sensor",
+    "code": "3CR300",
+    "description": "Sensor modules"
+  },
+  {
+    "section": "4.9.24.8",
+    "leaf_node": "Proximity Sensor",
+    "code": "3ZZ000",
+    "description": "Remaining electronical, electrical, or electromechanical parts/assemblies"
+  },
+  {
+    "section": "4.9.24.8",
+    "leaf_node": "Proximity Sensor",
+    "code": "3PP200",
+    "description": "Electronically controlled switches; incl proximity switch"
+  },
+  {
+    "section": "4.9.24.9",
+    "leaf_node": "Temperature Sensor",
+    "code": "3CR100",
+    "description": "Sensor elements; incl. SMD"
+  },
+  {
+    "section": "4.9.24.9",
+    "leaf_node": "Temperature Sensor",
+    "code": "3CR300",
+    "description": "Sensor modules"
+  },
+  {
+    "section": "4.9.24.9",
+    "leaf_node": "Temperature Sensor",
+    "code": "3ZZ000",
+    "description": "Remaining electronical, electrical, or electromechanical parts/assemblies"
+  },
+  {
+    "section": "4.9.24.10",
+    "leaf_node": "Other Sensor",
+    "code": "3CR100",
+    "description": "Sensor elements; incl. SMD"
+  },
+  {
+    "section": "4.9.24.10",
+    "leaf_node": "Other Sensor",
+    "code": "3CR300",
+    "description": "Sensor modules"
+  },
+  {
+    "section": "4.9.24.10",
+    "leaf_node": "Other Sensor",
+    "code": "3ZZ000",
+    "description": "Remaining electronical, electrical, or electromechanical parts/assemblies"
+  },
+  {
+    "section": "4.9.24.10",
+    "leaf_node": "Other Sensor",
+    "code": "3JA700",
+    "description": "IC voltage sensor/detector"
+  },
+  {
+    "section": "4.10.1",
+    "leaf_node": "Cable, Cord and Foil Assemblies",
+    "code": "3PH200",
+    "description": "Internal cable assembly, wire tree; incl cut on length wire"
+  },
+  {
+    "section": "4.10.1",
+    "leaf_node": "Cable, Cord and Foil Assemblies",
+    "code": "3PH300",
+    "description": "External interconnection cables (10 connections max.)"
+  },
+  {
+    "section": "4.10.1",
+    "leaf_node": "Cable, Cord and Foil Assemblies",
+    "code": "3PH400",
+    "description": "Interconnection cables for (low tension) power supply"
+  },
+  {
+    "section": "4.10.1",
+    "leaf_node": "Cable, Cord and Foil Assemblies",
+    "code": "3PH600",
+    "description": "Complex interconnection cables (11 connections and more)"
+  },
+  {
+    "section": "4.10.1",
+    "leaf_node": "Cable, Cord and Foil Assemblies",
+    "code": "3PH800",
+    "description": "Interconnect. cable for opto-electr. signals (plastic fibers)"
+  },
+  {
+    "section": "4.10.1",
+    "leaf_node": "Cable, Cord and Foil Assemblies",
+    "code": "3PJ000",
+    "description": "Internal flat/ribbon cable/foil assembly for electr. purpose"
+  },
+  {
+    "section": "4.10.1",
+    "leaf_node": "Cable, Cord and Foil Assemblies",
+    "code": "3QR000",
+    "description": "Power supply cords (cord sets)"
+  },
+  {
+    "section": "4.10.1",
+    "leaf_node": "Cable, Cord and Foil assemblies",
+    "code": "3VE510",
+    "description": "High voltage cables-medical"
+  },
+  {
+    "section": "4.10.1",
+    "leaf_node": "Cable, Cord and Foil assemblies",
+    "code": "3VF510",
+    "description": "Medical patient cable assembly"
+  },
+  {
+    "section": "4.10.1",
+    "leaf_node": "Cable, Cord and Foil assemblies",
+    "code": "3VF520",
+    "description": "Medic. intern cable assy., term. wire, rib. cable, board-board/ backplate"
+  },
+  {
+    "section": "4.10.1",
+    "leaf_node": "Cable, Cord and Foil assemblies",
+    "code": "3VF530",
+    "description": "Medical harness assemblies - multiple wire assemblies"
+  },
+  {
+    "section": "4.10.1",
+    "leaf_node": "Cable, Cord and Foil assemblies",
+    "code": "3VF540",
+    "description": "Medical cable harness complex"
+  },
+  {
+    "section": "4.10.1",
+    "leaf_node": "Cable, Cord and Foil assemblies",
+    "code": "3VF550",
+    "description": "Medical transducer cables"
+  },
+  {
+    "section": "4.10.1",
+    "leaf_node": "Cable, Cord and Foil assemblies",
+    "code": "3VF560",
+    "description": "Medical Fiber optic cable assemblies"
+  },
+  {
+    "section": "4.10.1",
+    "leaf_node": "Cable, Cord and Foil assemblies",
+    "code": "3VF570",
+    "description": "Medical RF rigid and semi-rigid cable assemblies"
+  },
+  {
+    "section": "4.10.2",
+    "leaf_node": "Connector Parts",
+    "code": "3QN100",
+    "description": "Connecting blocks (boards) and strips"
+  },
+  {
+    "section": "4.10.2",
+    "leaf_node": "Connector Parts",
+    "code": "3QN200",
+    "description": "Wire terminations, solder eyes, fastens"
+  },
+  {
+    "section": "4.10.2",
+    "leaf_node": "Connector Parts",
+    "code": "3QN300",
+    "description": "Connector Insulators"
+  },
+  {
+    "section": "4.10.2",
+    "leaf_node": "Connector Parts",
+    "code": "3QN600",
+    "description": "Male and female contacts"
+  },
+  {
+    "section": "4.10.2",
+    "leaf_node": "Connector Parts",
+    "code": "3QN900",
+    "description": "Remaining connecting articles"
+  },
+  {
+    "section": "4.10.3",
+    "leaf_node": "Connectors",
+    "code": "3QA000",
+    "description": "Connectors, coax"
+  },
+  {
+    "section": "4.10.3",
+    "leaf_node": "Connectors",
+    "code": "3QB000",
+    "description": "Connectors, foil"
+  },
+  {
+    "section": "4.10.3",
+    "leaf_node": "Connectors",
+    "code": "3QC100",
+    "description": "Connectors, internal, male straight"
+  },
+  {
+    "section": "4.10.3",
+    "leaf_node": "Connectors",
+    "code": "3QC200",
+    "description": "Connectors, internal, male 90 degrees"
+  },
+  {
+    "section": "4.10.3",
+    "leaf_node": "Connectors",
+    "code": "3QC300",
+    "description": "Connectors, internal, female straight"
+  },
+  {
+    "section": "4.10.3",
+    "leaf_node": "Connectors",
+    "code": "3QC400",
+    "description": "Connectors, internal, female 90 degrees"
+  },
+  {
+    "section": "4.10.3",
+    "leaf_node": "Connectors",
+    "code": "3QC900",
+    "description": "Connectors, internal, remaining"
+  },
+  {
+    "section": "4.10.3",
+    "leaf_node": "Connectors",
+    "code": "3QD000",
+    "description": "Connectors, external, digital audio/video/data"
+  },
+  {
+    "section": "4.10.3",
+    "leaf_node": "Connectors",
+    "code": "3QJ000",
+    "description": "Connectors, circular"
+  },
+  {
+    "section": "4.10.3",
+    "leaf_node": "Connectors",
+    "code": "3QK000",
+    "description": "Connectors, mains, and power"
+  },
+  {
+    "section": "4.10.3",
+    "leaf_node": "Connectors",
+    "code": "3QL000",
+    "description": "Connectors for fiber optics"
+  },
+  {
+    "section": "4.10.3",
+    "leaf_node": "Connectors",
+    "code": "3QM000",
+    "description": "Connectors, external, remaining"
+  },
+  {
+    "section": "4.10.3",
+    "leaf_node": "Connectors",
+    "code": "3QN100",
+    "description": "Connecting blocks (boards) and strips"
+  },
+  {
+    "section": "4.10.3",
+    "leaf_node": "Connectors",
+    "code": "3QN200",
+    "description": "Wire terminations, solder eyes, fastens"
+  },
+  {
+    "section": "4.10.3",
+    "leaf_node": "Connectors",
+    "code": "3QP000",
+    "description": "Connectors, external, analog audio/video"
+  },
+  {
+    "section": "4.10.4",
+    "leaf_node": "Fan",
+    "code": "3SY000",
+    "description": "Fans and blowers for internal cooling"
+  },
+  {
+    "section": "4.10.5",
+    "leaf_node": "Loudspeakers",
+    "code": "3RA000",
+    "description": "Loudspeakers, cone tweeters"
+  },
+  {
+    "section": "4.10.5",
+    "leaf_node": "Loudspeakers",
+    "code": "3RB000",
+    "description": "Loudspeakers, dome tweeters"
+  },
+  {
+    "section": "4.10.5",
+    "leaf_node": "Loudspeakers",
+    "code": "3RE000",
+    "description": "Loudspeakers, woofers, < 8 1/2\" round cone"
+  },
+  {
+    "section": "4.10.5",
+    "leaf_node": "Loudspeakers",
+    "code": "3RH000",
+    "description": "Loudspeakers, full range max. 4\" cone"
+  },
+  {
+    "section": "4.10.5",
+    "leaf_node": "Loudspeakers",
+    "code": "3RN000",
+    "description": "Remaining loudspeakers and accessories"
+  },
+  {
+    "section": "4.10.6",
+    "leaf_node": "Meter (VU)",
+    "code": "3ZZ500",
+    "description": "Analog electronic indicators (vu meter)"
+  },
+  {
+    "section": "4.10.7",
+    "leaf_node": "Microphones",
+    "code": "3RQ000",
+    "description": "Microphone elements"
+  },
+  {
+    "section": "4.10.8",
+    "leaf_node": "Motor",
+    "code": "3SR000",
+    "description": "AC asynchronous motors"
+  },
+  {
+    "section": "4.10.8",
+    "leaf_node": "Motor",
+    "code": "3SS000",
+    "description": "AC synchronous motors"
+  },
+  {
+    "section": "4.10.8",
+    "leaf_node": "Motor",
+    "code": "3SU000",
+    "description": "DC motors"
+  },
+  {
+    "section": "4.10.8",
+    "leaf_node": "Motor",
+    "code": "3SV000",
+    "description": "Commutator motors for ac and dc (universal motors)"
+  },
+  {
+    "section": "4.10.8",
+    "leaf_node": "Motor",
+    "code": "3SW100",
+    "description": "Motor Regulators"
+  },
+  {
+    "section": "4.10.8",
+    "leaf_node": "Motor",
+    "code": "3SW200",
+    "description": "Motor Carbon brushes and holders"
+  },
+  {
+    "section": "4.10.8",
+    "leaf_node": "Motor",
+    "code": "3SW500",
+    "description": "Motor controls"
+  },
+  {
+    "section": "4.10.8",
+    "leaf_node": "Motor",
+    "code": "3SW700",
+    "description": "Motion Drives and Amplifiers"
+  },
+  {
+    "section": "4.10.8",
+    "leaf_node": "Motor",
+    "code": "3SW800",
+    "description": "Motion Sensors & Encoders"
+  },
+  {
+    "section": "4.10.8",
+    "leaf_node": "Motor",
+    "code": "3SW900",
+    "description": "Motor accessories remaining"
+  },
+  {
+    "section": "4.10.9",
+    "leaf_node": "Other Electro-Mechanical Components",
+    "code": "3PF000",
+    "description": "Accessories for printed circuit boards"
+  },
+  {
+    "section": "4.10.9",
+    "leaf_node": "Other Electro-Mechanical Components",
+    "code": "3QT000",
+    "description": "Holders for electrical purposes"
+  },
+  {
+    "section": "4.10.9",
+    "leaf_node": "Other Electro-Mechanical Components",
+    "code": "3SQ000",
+    "description": "Pump (assembly), Compressor (assembly)"
+  },
+  {
+    "section": "4.10.9",
+    "leaf_node": "Other Electro-Mechanical Components",
+    "code": "3ZZ000",
+    "description": "Remaining electronical, electrical, or electromechanical parts/assemblies"
+  },
+  {
+    "section": "4.10.10",
+    "leaf_node": "Relays",
+    "code": "3PP100",
+    "description": "Relays"
+  },
+  {
+    "section": "4.10.11",
+    "leaf_node": "Sockets",
+    "code": "3QA000",
+    "description": "Connectors, coax"
+  },
+  {
+    "section": "4.10.11",
+    "leaf_node": "Sockets",
+    "code": "3QB000",
+    "description": "Connectors, foil"
+  },
+  {
+    "section": "4.10.11",
+    "leaf_node": "Sockets",
+    "code": "3QC100",
+    "description": "Connectors, internal, male straight"
+  },
+  {
+    "section": "4.10.11",
+    "leaf_node": "Sockets",
+    "code": "3QC200",
+    "description": "Connectors, internal, male 90 degrees"
+  },
+  {
+    "section": "4.10.11",
+    "leaf_node": "Sockets",
+    "code": "3QC300",
+    "description": "Connectors, internal, female straight"
+  },
+  {
+    "section": "4.10.11",
+    "leaf_node": "Sockets",
+    "code": "3QC400",
+    "description": "Connectors, internal, female 90 degrees"
+  },
+  {
+    "section": "4.10.11",
+    "leaf_node": "Sockets",
+    "code": "3QC900",
+    "description": "Connectors, internal, remaining"
+  },
+  {
+    "section": "4.10.11",
+    "leaf_node": "Sockets",
+    "code": "3QD000",
+    "description": "Connectors, external, digital audio/video/data"
+  },
+  {
+    "section": "4.10.11",
+    "leaf_node": "Sockets",
+    "code": "3QJ000",
+    "description": "Connectors, circular"
+  },
+  {
+    "section": "4.10.11",
+    "leaf_node": "Sockets",
+    "code": "3QK000",
+    "description": "Connectors, mains, and power"
+  },
+  {
+    "section": "4.10.11",
+    "leaf_node": "Sockets",
+    "code": "3QL000",
+    "description": "Connectors for fiber optics"
+  },
+  {
+    "section": "4.10.11",
+    "leaf_node": "Sockets",
+    "code": "3QM000",
+    "description": "Connectors, external, remaining"
+  },
+  {
+    "section": "4.10.11",
+    "leaf_node": "Sockets",
+    "code": "3QN100",
+    "description": "Connecting blocks (boards) and strips"
+  },
+  {
+    "section": "4.10.11",
+    "leaf_node": "Sockets",
+    "code": "3QP000",
+    "description": "Connectors, external, analog audio/video"
+  },
+  {
+    "section": "4.10.11",
+    "leaf_node": "Sockets",
+    "code": "3QQ000",
+    "description": "Connector-assembly for data & information processing equipment"
+  },
+  {
+    "section": "4.10.11",
+    "leaf_node": "Sockets",
+    "code": "3QT000",
+    "description": "Holders for electrical purposes"
+  },
+  {
+    "section": "4.10.12",
+    "leaf_node": "Switches",
+    "code": "3KK000",
+    "description": "Reeds"
+  },
+  {
+    "section": "4.10.12",
+    "leaf_node": "Switches",
+    "code": "3PN000",
+    "description": "Mechanically controlled switches"
+  },
+  {
+    "section": "4.10.12",
+    "leaf_node": "Switches",
+    "code": "3PP200",
+    "description": "Electronically controlled switches; incl proximity switch"
+  },
+  {
+    "section": "4.10.12",
+    "leaf_node": "Switches",
+    "code": "3PP300",
+    "description": "Thermostats"
+  },
+  {
+    "section": "4.10.12",
+    "leaf_node": "Switches",
+    "code": "3PS000",
+    "description": "Switch units"
+  },
+  {
+    "section": "4.10.13",
+    "leaf_node": "Test and Measurement Equipment and Accessories",
+    "code": "8HA800",
+    "description": "Philips-specified parts used in/to support manufact. process."
+  },
+  {
+    "section": "4.10.13",
+    "leaf_node": "Test and Measurement Equipment and Accessories",
+    "code": "8HF100",
+    "description": "Test & measurement equipment"
+  },
+  {
+    "section": "4.10.13",
+    "leaf_node": "Test and Measurement Equipment and Accessories",
+    "code": "8HF300",
+    "description": "Test & meas. equipment calibration & repair"
+  },
+  {
+    "section": "4.10.14",
+    "leaf_node": "Uncut Conductors and Cables",
+    "code": "1BA500",
+    "description": "Copper Wire (not woven)"
+  },
+  {
+    "section": "4.10.14",
+    "leaf_node": "Uncut Conductors and Cables",
+    "code": "1ZG000",
+    "description": "Insulated wire and cable for conduction of electricity & light"
+  },
+  {
+    "section": "4.10.14",
+    "leaf_node": "Uncut Conductors and Cables",
+    "code": "1ZG100",
+    "description": "Winding wire"
+  },
+  {
+    "section": "4.10.14",
+    "leaf_node": "Uncut Conductors and Cables",
+    "code": "1ZG200",
+    "description": "Equipment wire and cable without screening and/or sheath"
+  },
+  {
+    "section": "4.10.14",
+    "leaf_node": "Uncut Conductors and Cables",
+    "code": "1ZG300",
+    "description": "Mains supply cord (for cord set use 3QR000)"
+  },
+  {
+    "section": "4.10.14",
+    "leaf_node": "Uncut Conductors and Cables",
+    "code": "1ZG400",
+    "description": "Cable with screening; incl. coax"
+  },
+  {
+    "section": "4.10.14",
+    "leaf_node": "Uncut Conductors and Cables",
+    "code": "1ZG500",
+    "description": "Ribbon cable"
+  },
+  {
+    "section": "4.10.14",
+    "leaf_node": "Uncut Conductors and Cables",
+    "code": "1ZG600",
+    "description": "Cable for conduction of light"
+  },
+  {
+    "section": "4.10.14",
+    "leaf_node": "Uncut Conductors and Cables",
+    "code": "1ZG900",
+    "description": "Remaining insulated electrical wire and cable"
+  },
+  {
+    "section": "4.11",
+    "leaf_node": "Equipment for Factories - Warehouses - etc",
+    "code": "8HC200",
+    "description": "PCB equip, spare & consumable Philips owned production line"
+  },
+  {
+    "section": "4.11",
+    "leaf_node": "Equipment for Factories - Warehouses - etc",
+    "code": "8HC600",
+    "description": "Equipment for prod. process for Philips owned production line"
+  },
+  {
+    "section": "4.11",
+    "leaf_node": "Equipment for Factories - Warehouses - etc",
+    "code": "8HC800",
+    "description": "Mould. Equip., spare & consumable; Philips owned production line"
+  },
+  {
+    "section": "4.11",
+    "leaf_node": "Equipment for Factories - Warehouses - etc",
+    "code": "8HG400",
+    "description": "Mat handling-static storage products& consumables (no pallet)"
+  },
+  {
+    "section": "4.11",
+    "leaf_node": "Equipment for Factories - Warehouses - etc",
+    "code": "8HH100",
+    "description": "Mat handling-intern transport equip; incl maintenance & repair"
+  },
+  {
+    "section": "4.11",
+    "leaf_node": "Equipment for Factories - Warehouses - etc",
+    "code": "8HL200",
+    "description": "Heating, cooling, ventilation equipment, incl air filters"
+  },
+  {
+    "section": "4.12",
+    "leaf_node": "Laboratory Equipment",
+    "code": "8HC500",
+    "description": "Lab/Cleanroom safety protection/consumables, incl overalls"
+  },
+  {
+    "section": "4.12",
+    "leaf_node": "Laboratory Equipment",
+    "code": "8HF100",
+    "description": "Test & measurement equipment"
+  },
+  {
+    "section": "4.13.1",
+    "leaf_node": "Glass and Ceramics",
+    "code": "2HP700",
+    "description": "Piezo-electric ceramics-single crystal: plate, bar, disc, ring"
+  },
+  {
+    "section": "4.13.1",
+    "leaf_node": "Glass and Ceramics",
+    "code": "2HP900",
+    "description": "Miscellaneous piezo electric ceramics"
+  },
+  {
+    "section": "4.13.2",
+    "leaf_node": "Laminate",
+    "code": "1UL000",
+    "description": "Plastic laminates"
+  },
+  {
+    "section": "4.13.3",
+    "leaf_node": "Magnetic Materials",
+    "code": "2HH000",
+    "description": "Miscellaneous small ferrite products"
+  },
+  {
+    "section": "4.13.3",
+    "leaf_node": "Magnetic Materials",
+    "code": "2HN000",
+    "description": "Metal magnets"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1AA000",
+    "description": "Unalloyed steel and iron"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1AB000",
+    "description": "Low alloyed steel"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1AC000",
+    "description": "High alloyed steel, Chromium Nickel"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1BA900",
+    "description": "Remaining copper unalloyed; incl. woven wire"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1BB000",
+    "description": "Copper unalloyed ofhp/ofhc"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1BC000",
+    "description": "Copper low alloyed"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1BD000",
+    "description": "Copper tin alloys"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1BE000",
+    "description": "Copper aluminum alloys"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1BF000",
+    "description": "Copper zinc alloys"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1BH000",
+    "description": "Copper nickel zinc alloys (nickel silver)"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1BJ000",
+    "description": "Copper nickel alloys"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1BZ000",
+    "description": "Remaining copper and alloys"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1CA000",
+    "description": "Aluminum unalloyed"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1CB000",
+    "description": "Aluminum alloyed"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1DA900",
+    "description": "Nickel unalloyed remaining; incl strip, sheet, bar, tube, wire"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1DB000",
+    "description": "Nickel low alloyed (nimn, nickel for cathodes as niw etc."
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1DC000",
+    "description": "Nickelchromium alloys (e.g., inconel etc.)"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1DD000",
+    "description": "Nickel copper alloys"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1DE000",
+    "description": "Soft magnetic alloys (NI min. 36%)"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1DF000",
+    "description": "Nife expansion alloys"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1DJ000",
+    "description": "Thermobimetal/trimetal"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1EA000",
+    "description": "Tin, unalloyed"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1EM000",
+    "description": "Lead, unalloyed; incl strip, sheet, foil, ingot, powder"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1FA800",
+    "description": "Gold finished products acc. to Philips' or suppliers drawing"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1FA900",
+    "description": "Gold remaining; incl. ingot, sheet, bar, wire"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1FE000",
+    "description": "Palladium"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1FG000",
+    "description": "Platinum and platinum alloys"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1FN000",
+    "description": "Silver"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1FP000",
+    "description": "Silver alloys (> 1% alloy elements)"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1GA000",
+    "description": "Chromium"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1GD000",
+    "description": "Molybdenum"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1GE000",
+    "description": "Molybdenum alloys (> 1% alloy elements)"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1GF000",
+    "description": "Niobium"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1GK000",
+    "description": "Tantalum"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1GM000",
+    "description": "Titanium and alloys"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1GP000",
+    "description": "Tungsten"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1GQ000",
+    "description": "Tungsten alloys (incl. wcu) (> 1% alloy elements)"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1HB000",
+    "description": "Rare earth and remaining metals"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1HQ000",
+    "description": "Silicon"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1HR000",
+    "description": "Zinc"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1HT000",
+    "description": "Silicon wafers"
+  },
+  {
+    "section": "4.13.4",
+    "leaf_node": "Metals",
+    "code": "1ZZ000",
+    "description": "Remaining raw materials not mentioned before"
+  },
+  {
+    "section": "4.13.5",
+    "leaf_node": "Other Non-metallic",
+    "code": "1WA000",
+    "description": "Textile"
+  },
+  {
+    "section": "4.13.5",
+    "leaf_node": "Other Non-metallic",
+    "code": "1WD000",
+    "description": "Wood and wooden sheet materials"
+  },
+  {
+    "section": "4.13.5",
+    "leaf_node": "Other Non-metallic",
+    "code": "1ZZ000",
+    "description": "Remaining raw materials not mentioned before"
+  },
+  {
+    "section": "4.13.5",
+    "leaf_node": "Other Non-metallic",
+    "code": "2HW000",
+    "description": "Dielectric and insulation"
+  },
+  {
+    "section": "4.13.5",
+    "leaf_node": "Other Non-metallic",
+    "code": "2HW600",
+    "description": "High Tech Ceramics for X-ray"
+  },
+  {
+    "section": "4.13.5",
+    "leaf_node": "Other Non-metallic",
+    "code": "2HZ000",
+    "description": "Remaining magnetic and ceramic products"
+  },
+  {
+    "section": "4.13.6",
+    "leaf_node": "Rubbers",
+    "code": "1UU200",
+    "description": "Rubber, synthetic"
+  },
+  {
+    "section": "4.13.6",
+    "leaf_node": "Rubbers",
+    "code": "1UU600",
+    "description": "Thermoplastic rubber"
+  },
+  {
+    "section": "4.13.6",
+    "leaf_node": "Rubbers",
+    "code": "1UU100",
+    "description": "Natural rubber"
+  },
+  {
+    "section": "4.13.7",
+    "leaf_node": "Solder - Brazing and Welding Materials",
+    "code": "1EB000",
+    "description": "Tin/lead alloys"
+  },
+  {
+    "section": "4.13.7",
+    "leaf_node": "Solder - Brazing and Welding Materials",
+    "code": "1ED000",
+    "description": "Tin alloys remaining"
+  },
+  {
+    "section": "4.13.7",
+    "leaf_node": "Solder - Brazing and Welding Materials",
+    "code": "1ZK000",
+    "description": "Welding rods and welding wire"
+  },
+  {
+    "section": "4.13.7",
+    "leaf_node": "Solder - Brazing and Welding Materials",
+    "code": "8HL100",
+    "description": "Welding equipment, welding helmets and welding consumables"
+  },
+  {
+    "section": "4.14.1",
+    "leaf_node": "Accessories for Pipelines and Constructional Articles",
+    "code": "2QC000",
+    "description": "Sealing materials and components"
+  },
+  {
+    "section": "4.14.1",
+    "leaf_node": "Accessories for Pipelines and Constructional Articles",
+    "code": "2QD100",
+    "description": "Hoses"
+  },
+  {
+    "section": "4.14.1",
+    "leaf_node": "Accessories for Pipelines and Constructional Articles",
+    "code": "2QD200",
+    "description": "Hose connections"
+  },
+  {
+    "section": "4.14.1",
+    "leaf_node": "Accessories for Pipelines and Constructional Articles",
+    "code": "2QD300",
+    "description": "Pipe joints"
+  },
+  {
+    "section": "4.14.1",
+    "leaf_node": "Accessories for Pipelines and Constructional Articles",
+    "code": "2QD400",
+    "description": "Valves for liquid and gas"
+  },
+  {
+    "section": "4.14.1",
+    "leaf_node": "Accessories for Pipelines and Constructional Articles",
+    "code": "2QD600",
+    "description": "Steam traps and spare parts"
+  },
+  {
+    "section": "4.14.1",
+    "leaf_node": "Accessories for Pipelines and Constructional Articles",
+    "code": "2QD900",
+    "description": "Remaining hose/pipe parts, taps"
+  },
+  {
+    "section": "4.14.1",
+    "leaf_node": "Accessories for Pipelines and Constructional Articles",
+    "code": "2QF000",
+    "description": "Hydraulic components and assemblies"
+  },
+  {
+    "section": "4.14.1",
+    "leaf_node": "Accessories for Pipelines and Constructional Articles",
+    "code": "2QG500",
+    "description": "Pneumatic valves, electrically/mechanically controlled"
+  },
+  {
+    "section": "4.14.1",
+    "leaf_node": "Accessories for Pipelines and Constructional Articles",
+    "code": "2QG900",
+    "description": "Remaining pneumatic components and assemblies"
+  },
+  {
+    "section": "4.14.1",
+    "leaf_node": "Accessories for Pipelines and Constructional Articles",
+    "code": "3SQ000",
+    "description": "Pump (assembly), Compressor (assembly)"
+  },
+  {
+    "section": "4.14.2",
+    "leaf_node": "Carrying Component",
+    "code": "2GC000",
+    "description": "Textile products"
+  },
+  {
+    "section": "4.14.2",
+    "leaf_node": "Carrying Component",
+    "code": "4GM000",
+    "description": "Avent Products, Mother & Child Care products"
+  },
+  {
+    "section": "4.14.2",
+    "leaf_node": "Carrying Component",
+    "code": "4HD400",
+    "description": "Carry cases"
+  },
+  {
+    "section": "4.14.3",
+    "leaf_node": "Fixing Parts",
+    "code": "2NA000",
+    "description": "Screws and bolts with fixing thread"
+  },
+  {
+    "section": "4.14.3",
+    "leaf_node": "Fixing Parts",
+    "code": "2NB000",
+    "description": "Grub screws, set screws"
+  },
+  {
+    "section": "4.14.3",
+    "leaf_node": "Fixing Parts",
+    "code": "2NC000",
+    "description": "Other screws and bolts"
+  },
+  {
+    "section": "4.14.3",
+    "leaf_node": "Fixing Parts",
+    "code": "2ND000",
+    "description": "Nuts"
+  },
+  {
+    "section": "4.14.3",
+    "leaf_node": "Fixing Parts",
+    "code": "2NF000",
+    "description": "Washers and rings"
+  },
+  {
+    "section": "4.14.3",
+    "leaf_node": "Fixing Parts",
+    "code": "2NG000",
+    "description": "Rivets and pins"
+  },
+  {
+    "section": "4.14.3",
+    "leaf_node": "Fixing Parts",
+    "code": "2NH000",
+    "description": "Spring dowels, distance pieces and eyelets"
+  },
+  {
+    "section": "4.14.3",
+    "leaf_node": "Fixing Parts",
+    "code": "2NZ000",
+    "description": "Remaining mechanical fixing parts"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2AA000",
+    "description": "Bending and cutting of metal wire or metal strip"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2AG000",
+    "description": "Metal sheet working/stamping on machines w/o specific tools"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2AM000",
+    "description": "Bending metal tubes and pipes"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2AR000",
+    "description": "Profile rolling"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2BA000",
+    "description": "Stamped part made of steel"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2BD000",
+    "description": "Stamped part made of high alloyed steel, alloy element >=5%"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2BL000",
+    "description": "Stamped part made of aluminum or aluminum alloys"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2BM000",
+    "description": "Stamped part made of aluminum or aluminum alloys, anodized"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2BQ000",
+    "description": "Stamped part made of Tin/lead alloys"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2BR000",
+    "description": "Stamped part made of remaining metals"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2BZ000",
+    "description": "Stamped part made of remaining materials"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2CD000",
+    "description": "Metal part made with (low pressure) moulding in ingots"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2CL100",
+    "description": "Metal part made with machine casting large"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2CL200",
+    "description": "Metal part made with machine casting small"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2CZ000",
+    "description": "Metal part made with remain. heat-shaping/non-cutting technol"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2DB600",
+    "description": "Plastic parts made on universal cutting machines"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2DB900",
+    "description": "Non-plastic parts made on universal cutting machines"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2EA000",
+    "description": "Inject.mould-extrud-thermoform-3D print-blowing of plastics"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2EH000",
+    "description": "Inject. mould of thermoplastics-parts with decorative finish"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2EK000",
+    "description": "Plastics and rubbers vacuum thermo shaping"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2EL000",
+    "description": "Fiber related plastics"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2EL100",
+    "description": "Fiber glass covers"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2EL110",
+    "description": "Fiber Glass covers Single"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2EL120",
+    "description": "Fiber Glass covers set"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2EL200",
+    "description": "Fiber glass tabletops"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2EM000",
+    "description": "Plastic and rubbers pressure CHP"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2EQ000",
+    "description": "Moulding - injection moulding and extruding of rubber"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2EV000",
+    "description": "Plastic and rubbers pressure casting"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2EW000",
+    "description": "Plastic and rubbers RIM/TSG"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2GA000",
+    "description": "Wooden articles"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2GC000",
+    "description": "Textile products"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2JB000",
+    "description": "Other pressed glass"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2JC000",
+    "description": "Blown glass"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2JE000",
+    "description": "Quartz/vycor glass"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2JG000",
+    "description": "Flat glass"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2JH000",
+    "description": "Ceramic glass products"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2JJ000",
+    "description": "Sintered glass products"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2JZ000",
+    "description": "Remaining glass products"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2SH000",
+    "description": "Mechanical assembly of (mainly) plastic for consumer product"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2SM000",
+    "description": "Mechanical assembly of (mainly) metal for consumer product"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing component",
+    "code": "2TE110",
+    "description": "Assembly units large"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing component",
+    "code": "2TE120",
+    "description": "Assembly units small"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing component",
+    "code": "2TE210",
+    "description": "Heavy mechatronics"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing component",
+    "code": "2TE220",
+    "description": "Light mechatronics"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing component",
+    "code": "2TE230",
+    "description": "Mechanical Sub-Assemblies"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing component",
+    "code": "2TE240",
+    "description": "Static mechanics"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2TE300",
+    "description": "PMS Sheet welding constructions"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2TE310",
+    "description": "Complex welding constructions"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2TE320",
+    "description": "Deep pressure"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2TE330",
+    "description": "Magn mu metal shielding"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2TE340",
+    "description": "Single simple/complex products"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2TE350",
+    "description": "Spinning"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2TE360",
+    "description": "Tool related sheet metal"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2TE400",
+    "description": "Housing for X-Ray Tubes"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2YA100",
+    "description": "Subcontracted coated services"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2YA300",
+    "description": "Printing on parts"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "2YA900",
+    "description": "Other subcontracted services on parts"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "3DC910",
+    "description": "Holders for batteries"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "3PH100",
+    "description": "Insulation articles for electrical purposes"
+  },
+  {
+    "section": "4.14.4",
+    "leaf_node": "Housing Component",
+    "code": "4MZ140",
+    "description": "Patient tabletops"
+  },
+  {
+    "section": "4.14.5",
+    "leaf_node": "Machine Parts - Machines and Tools",
+    "code": "2AB000",
+    "description": "Winding of metal wire or metal strip"
+  },
+  {
+    "section": "4.14.5",
+    "leaf_node": "Machine Parts - Machines and Tools",
+    "code": "2QA000",
+    "description": "Mechanical transmission & components, mainly specified by supplier"
+  },
+  {
+    "section": "4.14.5",
+    "leaf_node": "Machine Parts - Machines and Tools",
+    "code": "2QB000",
+    "description": "Bearing &components, standard/ (mainly)specified by supplier"
+  },
+  {
+    "section": "4.14.5",
+    "leaf_node": "Machine Parts - Machines and Tools",
+    "code": "2QC000",
+    "description": "Sealing materials and components"
+  },
+  {
+    "section": "4.14.5",
+    "leaf_node": "Machine Parts - Machines and Tools",
+    "code": "8HA100",
+    "description": "Mechanical fasteners; incl screw, nut, bolt, hook, lock, bracket"
+  },
+  {
+    "section": "4.14.5",
+    "leaf_node": "Machine Parts - Machines and Tools",
+    "code": "8HA200",
+    "description": "Transmission, motor, bearing; incl chain, sprocket, sheaf, pulley"
+  },
+  {
+    "section": "4.14.5",
+    "leaf_node": "Machine Parts - Machines and Tools",
+    "code": "8HA400",
+    "description": "Plumbing; incl. valve, hose, fitting, clamp, collar, seal, gasket"
+  },
+  {
+    "section": "4.14.5",
+    "leaf_node": "Machine Parts - Machines and Tools",
+    "code": "8HA500",
+    "description": "Hydraulics and pneumatics"
+  },
+  {
+    "section": "4.14.5",
+    "leaf_node": "Machine Parts - Machines and Tools",
+    "code": "8HA700",
+    "description": "Pumps"
+  },
+  {
+    "section": "4.14.5",
+    "leaf_node": "Machine Parts - Machines and Tools",
+    "code": "8HA800",
+    "description": "Philips-specified parts used in/to support manufact. process"
+  },
+  {
+    "section": "4.14.5",
+    "leaf_node": "Machine Parts - Machines and Tools",
+    "code": "8HB000",
+    "description": "Electrical and electronic articles and parts"
+  },
+  {
+    "section": "4.14.5",
+    "leaf_node": "Machine Parts - Machines and Tools",
+    "code": "8HD400",
+    "description": "DIES, MOULDS, TOOLING-USED AT INTERNAL MANUF."
+  },
+  {
+    "section": "4.14.5",
+    "leaf_node": "Machine Parts - Machines and Tools",
+    "code": "8HD500",
+    "description": "DIES, MOULDS, TOOLING & OTHER CAPEX-USED AT EXTERNAL MANUF."
+  },
+  {
+    "section": "4.14.5",
+    "leaf_node": "Machine Parts - Machines and Tools",
+    "code": "8HK100",
+    "description": "Chemicals/paints; incl silicon, lubricant, adhesive, cleaner"
+  },
+  {
+    "section": "4.14.5",
+    "leaf_node": "Machine Parts - Machines and Tools",
+    "code": "8HK200",
+    "description": "Metal stock parts: incl bar-,tube stock, extruded bar, angle"
+  },
+  {
+    "section": "4.14.5",
+    "leaf_node": "Machine Parts - Machines and Tools",
+    "code": "8HK300",
+    "description": "Ladders and lifting cables, lifting chains, lifting hooks"
+  },
+  {
+    "section": "4.14.6",
+    "leaf_node": "Opto Mechanical Component",
+    "code": "2EA000",
+    "description": "Inject.mould-extrud-thermoform-3D print-blowing of plastics"
+  },
+  {
+    "section": "4.14.6",
+    "leaf_node": "Opto Mechanical Component",
+    "code": "2JF000",
+    "description": "Optical glass"
+  },
+  {
+    "section": "4.14.6",
+    "leaf_node": "Opto Mechanical Component",
+    "code": "3VE800",
+    "description": "optics"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2AA000",
+    "description": "Bending and cutting of metal wire or metal strip"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2AB000",
+    "description": "Winding of metal wire or metal strip"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2AG000",
+    "description": "Metal sheet working/stamping on machines w/o specific tools"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2AJ000",
+    "description": "Cold heading of metal; incl. (alloy of) steel, CU, AL, W"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2AK000",
+    "description": "Chemical and electrolytic styling (etching) of metal"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2AM000",
+    "description": "Bending metal tubes and pipes"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2AP000",
+    "description": "Profile extrusion of metal; incl. Aluminum, Copper"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2AR000",
+    "description": "Profile rolling"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2BA000",
+    "description": "Stamped part made of steel"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2BD000",
+    "description": "Stamped part made of high alloyed steel, alloy element >=5%"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2BQ000",
+    "description": "Stamped part made of Tin/lead alloys"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2BR000",
+    "description": "Stamped part made of remaining metals"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2BZ000",
+    "description": "Stamped part made of remaining materials"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2CD000",
+    "description": "Metal part made with (low pressure) moulding in ingots"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2CL100",
+    "description": "Metal part made with machine casting large"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2CL200",
+    "description": "Metal part made with machine casting small"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2CR100",
+    "description": "Lead parts for X-Ray"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2CR200",
+    "description": "High Tech Metals for X-Ray"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2CZ000",
+    "description": "Metal part made with remain. heat-shaping/non-cutting technol"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2DB600",
+    "description": "Plastic parts made on universal cutting machines"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2DB900",
+    "description": "Non-plastic parts made on universal cutting machines"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2EA000",
+    "description": "Inject.mould-extrud-thermoform-3D print-blowing of plastics"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2EP100",
+    "description": "Die-cut foils and sheets"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2EQ000",
+    "description": "Moulding - injection moulding and extruding of rubber"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2EV000",
+    "description": "Plastic and rubbers pressure casting"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2EW000",
+    "description": "Plastic and rubbers RIM/TSG"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2QA000",
+    "description": "Mechanical transmission & components, mainly specified by supplier"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2QB000",
+    "description": "Bearing &components, standard/ (mainly)specified by supplier"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2QC000",
+    "description": "Sealing materials and components"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2QD100",
+    "description": "Hoses"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2QD200",
+    "description": "Hose connections"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2QD300",
+    "description": "Pipe joints"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2QD400",
+    "description": "Valves for liquid and gas"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2QD600",
+    "description": "Steam traps and spare parts"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2QD900",
+    "description": "Remaining hose/pipe parts, taps"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2SH000",
+    "description": "Mechanical assembly of (mainly) plastic for consumer product"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2SM000",
+    "description": "Mechanical assembly of (mainly) metal for consumer product"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2TE230",
+    "description": "Mechanical Sub-Assemblies"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "2ZA000",
+    "description": "Remaining mechanical articles and assemblies"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "3AZ000",
+    "description": "Supplementary articles for diodes and controlled rectifiers"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "3BZ000",
+    "description": "Supplementary articles for transistors"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "3CZ000",
+    "description": "Supplementary articles for opto-electronic art.& transducers"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "3DC910",
+    "description": "Holders for batteries"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "3PF000",
+    "description": "Accessories for printed circuit boards"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "3PH100",
+    "description": "Insulation articles for electrical purposes"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "3PH700",
+    "description": "Cable marking and cable bundling articles"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "4GK710",
+    "description": "Air clean filters"
+  },
+  {
+    "section": "4.14.7",
+    "leaf_node": "Other Mechanical Component",
+    "code": "4GM000",
+    "description": "Avent Products, Mother & Child Care products"
+  },
+  {
+    "section": "4.14.8.1",
+    "leaf_node": "Containers",
+    "code": "2VZ000",
+    "description": "Remaining packing products"
+  },
+  {
+    "section": "4.14.8.2",
+    "leaf_node": "Packing Boxes",
+    "code": "2VA000",
+    "description": "Corrugated cardboard packing articles"
+  },
+  {
+    "section": "4.14.8.2",
+    "leaf_node": "Packing Boxes",
+    "code": "2VB000",
+    "description": "Corrugated paper packing articles"
+  },
+  {
+    "section": "4.14.8.2",
+    "leaf_node": "Packing Boxes",
+    "code": "2VC000",
+    "description": "Cardboard packing articles"
+  },
+  {
+    "section": "4.14.8.2",
+    "leaf_node": "Packing Boxes",
+    "code": "2VE000",
+    "description": "Wooden packing articles"
+  },
+  {
+    "section": "4.14.8.2",
+    "leaf_node": "Packing Boxes",
+    "code": "2VF000",
+    "description": "Glass packing articles"
+  },
+  {
+    "section": "4.14.8.2",
+    "leaf_node": "Packing Boxes",
+    "code": "2VG000",
+    "description": "Textile packing articles"
+  },
+  {
+    "section": "4.14.8.2",
+    "leaf_node": "Packing Boxes",
+    "code": "2VH000",
+    "description": "(Artificial) leather packing articles"
+  },
+  {
+    "section": "4.14.8.2",
+    "leaf_node": "Packing Boxes",
+    "code": "2VJ000",
+    "description": "Plastic packing articles"
+  },
+  {
+    "section": "4.14.8.2",
+    "leaf_node": "Packing Boxes",
+    "code": "2VZ000",
+    "description": "Remaining packing products"
+  },
+  {
+    "section": "4.14.8.3",
+    "leaf_node": "Other Packing Components",
+    "code": "1SR900",
+    "description": "Polybutylene terephthalate basic shape; incl film, bar, tube"
+  },
+  {
+    "section": "4.14.8.3",
+    "leaf_node": "Other Packing Components",
+    "code": "1SV900",
+    "description": "Polyethylene (PE) basic shape; incl. film, sheet, bar, tube"
+  },
+  {
+    "section": "4.14.8.3",
+    "leaf_node": "Other Packing Components",
+    "code": "1SY900",
+    "description": "Polyethylene terephthalate (PET) basic shape; incl. film, bar."
+  },
+  {
+    "section": "4.14.8.3",
+    "leaf_node": "Other Packing Components",
+    "code": "1TL900",
+    "description": "Polystyrene/styrene butadiene basic shape; incl. film, bar, tube"
+  },
+  {
+    "section": "4.14.8.3",
+    "leaf_node": "Other Packing Components",
+    "code": "1TU900",
+    "description": "Polyvinylchloride remaining shapes"
+  },
+  {
+    "section": "4.14.8.3",
+    "leaf_node": "Other Packing Components",
+    "code": "1WG000",
+    "description": "Paper, cardboard (unprinted) and cellulose"
+  },
+  {
+    "section": "4.14.8.3",
+    "leaf_node": "Other Packing Components",
+    "code": "2VA000",
+    "description": "Corrugated cardboard packing articles"
+  },
+  {
+    "section": "4.14.8.3",
+    "leaf_node": "Other Packing Components",
+    "code": "2VB000",
+    "description": "Corrugated paper packing articles"
+  },
+  {
+    "section": "4.14.8.3",
+    "leaf_node": "Other Packing Components",
+    "code": "2VC000",
+    "description": "Cardboard packing articles"
+  },
+  {
+    "section": "4.14.8.3",
+    "leaf_node": "Other Packing Components",
+    "code": "2VE000",
+    "description": "Wooden packing articles"
+  },
+  {
+    "section": "4.14.8.3",
+    "leaf_node": "Other Packing Components",
+    "code": "2VF000",
+    "description": "Glass packing articles"
+  },
+  {
+    "section": "4.14.8.3",
+    "leaf_node": "Other Packing Components",
+    "code": "2VG000",
+    "description": "Textile packing articles"
+  },
+  {
+    "section": "4.14.8.3",
+    "leaf_node": "Other Packing Components",
+    "code": "2VH000",
+    "description": "(Artificial) leather packing articles"
+  },
+  {
+    "section": "4.14.8.3",
+    "leaf_node": "Other Packing Components",
+    "code": "2VJ000",
+    "description": "Plastic packing articles"
+  },
+  {
+    "section": "4.14.8.3",
+    "leaf_node": "Other Packing Components",
+    "code": "2VZ000",
+    "description": "Remaining packing products"
+  },
+  {
+    "section": "4.14.8.3",
+    "leaf_node": "Other Packing Components",
+    "code": "2VZ300",
+    "description": "Desiccant"
+  },
+  {
+    "section": "4.14.8.4",
+    "leaf_node": "Pallets",
+    "code": "8DK100",
+    "description": "Pallets, pallet boxes & material containers"
+  },
+  {
+    "section": "4.14.9",
+    "leaf_node": "Paperwork",
+    "code": "2WB000",
+    "description": "Directions for use, guarantee cards"
+  },
+  {
+    "section": "4.14.9",
+    "leaf_node": "Paperwork",
+    "code": "2WC000",
+    "description": "Technical and service documentation, manuals"
+  },
+  {
+    "section": "4.14.9",
+    "leaf_node": "Paperwork",
+    "code": "2WE000",
+    "description": "Indication articles, labels, and stickers"
+  },
+  {
+    "section": "4.14.10.1",
+    "leaf_node": "Biopsy Components",
+    "code": "4MT820",
+    "description": "Biopsy Guides"
+  },
+  {
+    "section": "4.14.10.1",
+    "leaf_node": "Biopsy Components",
+    "code": "4MV110",
+    "description": "Sterile covers"
+  },
+  {
+    "section": "4.14.10.2",
+    "leaf_node": "Medical Consumables",
+    "code": "4MV000",
+    "description": "Medical Consumables"
+  },
+  {
+    "section": "4.14.10.2",
+    "leaf_node": "Medical Consumables",
+    "code": "4MV100",
+    "description": "Medical Disposables"
+  },
+  {
+    "section": "4.14.10.2",
+    "leaf_node": "Medical Consumables",
+    "code": "4MV300",
+    "description": "Contrast media"
+  },
+  {
+    "section": "4.14.10.2",
+    "leaf_node": "Medical Consumables",
+    "code": "4MV510",
+    "description": "Chart paper for medical examinations"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MA600",
+    "description": "Universal - conventional tables (medical)"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MA800",
+    "description": "Universal - remote controlled tables (medical)"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4ME800",
+    "description": "X-Ray accessories"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4ME810",
+    "description": "Accessories for film processing"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4ME830",
+    "description": "Radiation protection products"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4ME831",
+    "description": "Lead screens"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4ME839",
+    "description": "Remaining radiation protection products"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4ME890",
+    "description": "Other X-Ray Accessories"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4ME900",
+    "description": "Medical diagnostic equipment remaining"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MJ100",
+    "description": "Radiation monitors, nuclear medicine"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MR000",
+    "description": "Hearing aids and equipment"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MT300",
+    "description": "Laboratory equipment, furniture, and accessories - medical"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MT400",
+    "description": "Physiotherapy and rehabilitation equipment"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MV120",
+    "description": "Syringes"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MV400",
+    "description": "Medical supplies"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MV410",
+    "description": "Invasive blood pressure transducers"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MV420",
+    "description": "SPO2 sensors"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MV430",
+    "description": "ECG/EEG electrodes"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MV440",
+    "description": "Temperature probes"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MV450",
+    "description": "Noninvasive blood pressure supplies"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MV460",
+    "description": "Gas monitoring supplies"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MV470",
+    "description": "Defibrilator supplies"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MV480",
+    "description": "Fetal supplies"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MV490",
+    "description": "Flexible patient tubing/sleeving"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MV500",
+    "description": "Medical supplies continued"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MW130",
+    "description": "Radiation shielding"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MZ000",
+    "description": "Remaining medical re-sales products"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MZ100",
+    "description": "Patient support and positioning"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MZ110",
+    "description": "Handl /arm rests filt"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MZ120",
+    "description": "Mattresses/head rests"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MZ130",
+    "description": "Patient table very simple"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MZ200",
+    "description": "Furniture"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MZ210",
+    "description": "Medical furniture"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MZ220",
+    "description": "General furniture"
+  },
+  {
+    "section": "4.14.10.3",
+    "leaf_node": "Other Medical Accessories",
+    "code": "4MZ400",
+    "description": "Mobile containers"
+  },
+  {
+    "section": "4.14.11",
+    "leaf_node": "Tape",
+    "code": "1ZD000",
+    "description": "Adhesive tape"
+  },
+  {
+    "section": "4.14.11",
+    "leaf_node": "Tape",
+    "code": "1ZD200",
+    "description": "Self-adhesive tape on plastic or rubber basis"
+  },
+  {
+    "section": "4.14.11",
+    "leaf_node": "Tape",
+    "code": "1ZD400",
+    "description": "Self-adhesive tape on paper basis"
+  },
+  {
+    "section": "4.14.11",
+    "leaf_node": "Tape",
+    "code": "1ZD900",
+    "description": "Adhesive tape remaining"
+  },
+  {
+    "section": "4.14.12",
+    "leaf_node": "Label and Sticker",
+    "code": "2WE000",
+    "description": "Indication articles, labels, and stickers"
+  },
+  {
+    "section": "4.15",
+    "leaf_node": "Media",
+    "code": "4EB000",
+    "description": "Magnetic. read-out data, sound, and image (and sound) carrier"
+  },
+  {
+    "section": "4.15",
+    "leaf_node": "Media",
+    "code": "4EC000",
+    "description": "Optically read-out data, sound, and image (and sound) carrier"
+  },
+  {
+    "section": "4.16",
+    "leaf_node": "Not Classified",
+    "code": "3ZZ000",
+    "description": "Remaining electronical / electrical or electromechanical parts/assemblies"
+  },
+  {
+    "section": "4.16",
+    "leaf_node": "Not Classified",
+    "code": "3ZZ400",
+    "description": "Kits (components)"
+  },
+  {
+    "section": "4.16",
+    "leaf_node": "Not Classified",
+    "code": "8AB200",
+    "description": "Design & constr. project Philips occupying property, PRE managed"
+  },
+  {
+    "section": "4.16",
+    "leaf_node": "Not Classified",
+    "code": "8AC400",
+    "description": "Total Facility Management (TFM) Core Services"
+  },
+  {
+    "section": "4.16",
+    "leaf_node": "Not Classified",
+    "code": "8AE200",
+    "description": "Industrial Waste disposal & recycling services"
+  },
+  {
+    "section": "4.17",
+    "leaf_node": "Office Supplies",
+    "code": "8AB400",
+    "description": "Furniture & Furnishing: Real Estate Project Philips occupying property"
+  },
+  {
+    "section": "4.17",
+    "leaf_node": "Office Supplies",
+    "code": "8AC100",
+    "description": "Facilities Management Services non-TFM; incl. office supplies"
+  },
+  {
+    "section": "4.17",
+    "leaf_node": "Office Supplies",
+    "code": "8ED000",
+    "description": "Enterprise IT PRINTING & COPYING DEVICES"
+  },
+  {
+    "section": "4.18",
+    "leaf_node": "Personal Protection",
+    "code": "8HC400",
+    "description": "Work safety protection; incl eye protection, gloves, workwear & laundry"
+  },
+  {
+    "section": "4.18",
+    "leaf_node": "Personal Protection",
+    "code": "8HC500",
+    "description": "Lab/Cleanroom safety protection/consumables, incl overalls"
+  },
+  {
+    "section": "4.19",
+    "leaf_node": "Printed Board",
+    "code": "3PA000",
+    "description": "Printed circuit boards, monolayer (rigid)"
+  },
+  {
+    "section": "4.19",
+    "leaf_node": "Printed Board",
+    "code": "3PB000",
+    "description": "Printed circuit boards, bilayer (rigid)"
+  },
+  {
+    "section": "4.19",
+    "leaf_node": "Printed Board",
+    "code": "3PC000",
+    "description": "Printed circuit boards, multilayer (rigid)"
+  },
+  {
+    "section": "4.19",
+    "leaf_node": "Printed Board",
+    "code": "3PD000",
+    "description": "Printed circuit boards, flex/flex - rigid"
+  },
+  {
+    "section": "4.19",
+    "leaf_node": "Printed Board",
+    "code": "3VF120",
+    "description": "Flex prints/raw boards-medical"
+  },
+  {
+    "section": "4.20",
+    "leaf_node": "Services & Consultancies",
+    "code": "4MH200",
+    "description": "Training Services Medical"
+  },
+  {
+    "section": "4.20",
+    "leaf_node": "Services & Consultancies",
+    "code": "4MH500",
+    "description": "Quality Control Services"
+  },
+  {
+    "section": "4.20",
+    "leaf_node": "Services & Consultancies",
+    "code": "4MH600",
+    "description": "Calibration Services"
+  },
+  {
+    "section": "4.20",
+    "leaf_node": "Services & Consultancies",
+    "code": "4MZ300",
+    "description": "Consultancy Medical Products"
+  },
+  {
+    "section": "4.21",
+    "leaf_node": "Software",
+    "code": "3YA000",
+    "description": "Royalties"
+  },
+  {
+    "section": "4.21",
+    "leaf_node": "Software",
+    "code": "3YB100",
+    "description": "Off the Shelf SW licenses Medical Applications"
+  },
+  {
+    "section": "4.21",
+    "leaf_node": "Software",
+    "code": "3YB200",
+    "description": "Customized SW licenses Medical Applications"
+  },
+  {
+    "section": "4.21",
+    "leaf_node": "Software",
+    "code": "3YB300",
+    "description": "SW Licenses maintenance & support fees"
+  },
+  {
+    "section": "4.21",
+    "leaf_node": "Software",
+    "code": "3YB400",
+    "description": "Cloud Infrastructure Services"
+  },
+  {
+    "section": "4.21",
+    "leaf_node": "Software",
+    "code": "3YB500",
+    "description": "Software as a Service"
+  },
+  {
+    "section": "4.21",
+    "leaf_node": "Software",
+    "code": "3YB900",
+    "description": "Other SW licenses"
+  },
+  {
+    "section": "4.21",
+    "leaf_node": "Software",
+    "code": "3YC000",
+    "description": "Non recurring expenses for software customization"
+  },
+  {
+    "section": "4.21",
+    "leaf_node": "Software",
+    "code": "3YD000",
+    "description": "Software-own development"
+  },
+  {
+    "section": "4.21",
+    "leaf_node": "Software",
+    "code": "4MZ600",
+    "description": "Software keys to unlock software options"
+  },
+  {
+    "section": "4.21",
+    "leaf_node": "Software",
+    "code": "4MZ700",
+    "description": "Other software options"
+  },
+  {
+    "section": "4.21",
+    "leaf_node": "Software",
+    "code": "4QV100",
+    "description": "System software"
+  },
+  {
+    "section": "4.21",
+    "leaf_node": "Software",
+    "code": "4QV120",
+    "description": "Translators / Compilers"
+  },
+  {
+    "section": "4.21",
+    "leaf_node": "Software",
+    "code": "4QV200",
+    "description": "Downloadable Philips Software"
+  },
+  {
+    "section": "4.21",
+    "leaf_node": "Software",
+    "code": "8EB000",
+    "description": "Business IT SOFTWARE"
+  },
+  {
+    "section": "4.21",
+    "leaf_node": "Software",
+    "code": "8EB100",
+    "description": "Enterprise IT Software licenses"
+  },
+  {
+    "section": "4.21",
+    "leaf_node": "Software",
+    "code": "8EB200",
+    "description": "Enterprise IT Software maintenance"
+  },
+  {
+    "section": "4.21",
+    "leaf_node": "Software",
+    "code": "8EB500",
+    "description": "Enterprise IT PC & Server SFTW incl. M&S"
+  },
+  {
+    "section": "4.21",
+    "leaf_node": "Software",
+    "code": "8EJ000",
+    "description": "Enterprise IT DESIGN SOFTWARE LICENSES & MAINTENANCE/SUPPORT"
+  },
+  {
+    "section": "4.22",
+    "leaf_node": "Tools",
+    "code": "8HD100",
+    "description": "Hand tools, corded/cordless power tools; incl electric torch"
+  },
+  {
+    "section": "4.22",
+    "leaf_node": "Tools",
+    "code": "8HD700",
+    "description": "Consumable for tool; incl sawblade, cutting, drilling"
+  },
+  {
+    "section": "4.22",
+    "leaf_node": "Tools",
+    "code": "8HD800",
+    "description": "Abrasives, files, deburring tools"
+  },
+  {
+    "section": "4.22",
+    "leaf_node": "Tools",
+    "code": "8HK400",
+    "description": "Clamps, holders, magnetic holders, positioners, vises"
+  },
+  {
+    "section": "4.22",
+    "leaf_node": "Tools",
+    "code": "8HL100",
+    "description": "Welding equipment, welding helmets and welding consumables"
+  },
+  {
+    "section": "4.23",
+    "leaf_node": "Transport",
+    "code": "8DK100",
+    "description": "Pallets, pallet boxes & material containers"
+  },
+  {
+    "section": "4.23",
+    "leaf_node": "Transport",
+    "code": "8HG400",
+    "description": "Mat handling-static storage products & consumables (no pallet)."
+  },
+  {
+    "section": "4.23",
+    "leaf_node": "Transport",
+    "code": "8HH100",
+    "description": "Mat handling-intern transport equip; incl maintenance & repair"
+  },
+  {
+    "section": "4.24",
+    "leaf_node": "Transport Packaging",
+    "code": "2VA000",
+    "description": "Corrugated cardboard packing articles"
+  },
+  {
+    "section": "4.24",
+    "leaf_node": "Transport Packaging",
+    "code": "2VE000",
+    "description": "Wooden packing articles"
+  },
+  {
+    "section": "4.24",
+    "leaf_node": "Transport Packaging",
+    "code": "2VJ000",
+    "description": "Plastic packing articles"
+  },
+  {
+    "section": "4.24",
+    "leaf_node": "Transport Packaging",
+    "code": "2VZ000",
+    "description": "Remaining packing products"
+  }
+]

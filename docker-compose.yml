@@ -1,0 +1,31 @@
+# Windchill Assistant chatbot
+#   Start:  docker compose up -d --build      ->  http://localhost:5000
+#   Logs:   docker compose logs -f
+#   Stop:   docker compose down
+#
+# Deployment: set IMAGE to the registry reference pushed by build-push.ps1/.sh,
+# e.g. IMAGE=<registry>/<repo>/windchill-chatbot-app:0.1.0, then `docker compose up -d`.
+services:
+  windchill-chatbot-app:
+    image: ${IMAGE:-windchill-chatbot-app:latest}
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        APP_VERSION: ${APP_VERSION:-dev}
+    container_name: windchill-chatbot-app
+    restart: unless-stopped
+    ports:
+      - "${HOST_PORT:-5000}:5000"
+    env_file:
+      - .env
+    environment:
+      # Ollama (AI fallback) running on the Docker host; override in .env if elsewhere.
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - chatbot-logs:/app/logs
+
+volumes:
+  chatbot-logs:

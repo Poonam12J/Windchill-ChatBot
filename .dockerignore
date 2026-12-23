@@ -1,0 +1,45 @@
+# Secrets — supplied at runtime via env_file, never baked into the image
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+
+# Local environments / caches
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+.git/
+.vscode/
+.idea/
+
+# Runtime output
+logs/
+data/kb_index.json
+data/kb_images/
+*.out
+audit_qa.py
+clean_qa.py
+test_api.py
+CONSUMING_THE_API 8.md
+DXR_APPS_CONTAINER_GUIDE.md
+nextjs-containerization.prompt.md
+version.txt
+
+# Large / unrelated content
+*.zip
+**/*.mp4
+**/*.url
+windchill_plm 3/
+Python_App_Containerization_Guide_*.docx
+~$*
+**/~$*
+
+# Container tooling itself
+Dockerfile
+docker-compose.yml
+.dockerignore
+build-push.ps1
+build-push.sh
